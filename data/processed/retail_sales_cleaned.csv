@@ -1,0 +1,1001 @@
+order_id,order_date,customer_id,customer_name,region,category,product_name,quantity,unit_price,total_amount,profit
+ORD00051,2023-01-01,CUST5978,Isabella Miller,West,Sports,Running Shoes,6,530.67,3184.02,773.71
+ORD00333,2023-01-02,CUST4496,Amelia Williams,South,Sports,Dumbbells,1,425.17,425.17,101.62
+ORD00028,2023-01-03,CUST7396,Robert Anderson,East,Books,Technical Manual,2,48.29,96.58,33.71
+ORD00778,2023-01-03,CUST3523,Robert Martinez,West,Electronics,Camera,3,1015.57,3046.71,632.31
+ORD00103,2023-01-03,CUST5634,Isabella Jackson,West,Clothing,Sneakers,1,87.71,87.71,19.21
+ORD00842,2023-01-04,CUST7564,James Martinez,East,Sports,Yoga Mat,3,106.45,319.35,63.84
+ORD00542,2023-01-07,CUST9871,Emma Thomas,East,Sports,Tennis Racket,2,404.03,808.06,280.46
+ORD00655,2023-01-07,CUST2865,David Hernandez,West,Sports,Running Shoes,2,768.89,1537.78,486.57
+ORD00522,2023-01-08,CUST9561,Sophia Taylor,North,Books,Technical Manual,1,18.22,18.22,5.66
+ORD00334,2023-01-09,CUST6629,Sophia Wilson,South,Books,Fiction Novel,1,19.16,19.16,3.22
+ORD00538,2023-01-10,CUST5314,Ava Martinez,North,Books,Technical Manual,1,39.95,39.95,8.73
+ORD00989,2023-01-10,CUST9188,Mia Hernandez,South,Books,Biography,1,37.43,37.43,8.63
+ORD00358,2023-01-10,CUST6488,John Gonzalez,East,Electronics,Smartphone,2,818.23,1636.46,323.42
+ORD00968,2023-01-11,CUST2208,Mia Smith,North,Clothing,Jacket,1,74.46,74.46,20.57
+ORD00014,2023-01-12,CUST2876,Harper Rodriguez,East,Electronics,Tablet,1,680.41,680.41,163.81
+ORD00694,2023-01-12,CUST8681,Joseph Taylor,West,Sports,Bicycle,1,278.58,278.58,61.45
+ORD00452,2023-01-13,CUST9598,Daniel Jackson,South,Home & Kitchen,Air Fryer,2,221.16,442.32,128.32
+ORD00276,2023-01-13,CUST1274,Thomas Rodriguez,East,Electronics,Smart Watch,2,1229.08,2458.16,700.1
+ORD00785,2023-01-14,CUST3243,Thomas Martinez,East,Books,Biography,1,23.61,23.61,7.84
+ORD00795,2023-01-15,CUST9664,James Miller,East,Clothing,Dress,1,15.58,15.58,4.6
+ORD00433,2023-01-15,CUST6279,Thomas Miller,North,Electronics,Camera,2,1113.72,2227.44,434.91
+ORD00107,2023-01-16,CUST3361,Charlotte Jones,North,Books,Cookbook,2,23.54,47.08,13.58
+ORD00267,2023-01-16,CUST4470,James Brown,West,Clothing,Hoodie,3,96.59,289.77,55.32
+ORD00729,2023-01-17,CUST8978,Michael Smith,North,Clothing,T-Shirt,1,110.41,110.41,29.67
+ORD00788,2023-01-18,CUST8856,Mia Martinez,East,Clothing,Sneakers,2,135.11,270.22,72.83
+ORD00078,2023-01-18,CUST2524,Isabella Davis,West,Clothing,Jacket,1,104.63,104.63,23.42
+ORD00571,2023-01-20,CUST3492,Emma Moore,North,Clothing,T-Shirt,2,53.09,106.18,18.58
+ORD00066,2023-01-20,CUST9837,Emma Lopez,South,Electronics,Camera,2,108.37,216.74,33.86
+ORD00153,2023-01-20,CUST8532,Michael Hernandez,West,Sports,Football,1,573.41,573.41,133.91
+ORD00925,2023-01-20,CUST5504,James Davis,West,Electronics,Smart Watch,2,929.94,1859.88,428.44
+ORD00439,2023-01-21,CUST1790,Sophia Wilson,West,Books,Fiction Novel,3,31.89,95.67,23.43
+ORD00887,2023-01-22,CUST3643,Isabella Miller,West,Home & Kitchen,Vacuum Cleaner,3,112.04,336.12,65.19
+ORD00251,2023-01-23,CUST7487,Robert Smith,South,Sports,Yoga Mat,1,55.33,55.33,12.11
+ORD00666,2023-01-24,CUST6114,James Hernandez,South,Clothing,Jacket,1,52.35,52.35,11.19
+ORD00611,2023-01-25,CUST5994,Olivia Lopez,West,Sports,Dumbbells,1,363.56,363.56,121.74
+ORD00766,2023-01-26,CUST7628,Amelia Jones,West,Home & Kitchen,Coffee Maker,2,26.61,53.22,15.84
+ORD00923,2023-01-26,CUST6060,Harper Brown,North,Clothing,Dress,4,88.15,352.6,106.32
+ORD00132,2023-01-27,CUST3159,John Lopez,South,Sports,Tennis Racket,1,32.31,32.31,6.56
+ORD00003,2023-01-28,CUST4257,Harper Wilson,South,Books,Self-Help Book,3,21.13,63.39,20.53
+ORD00815,2023-01-28,CUST6591,Richard Brown,West,Home & Kitchen,Toaster,4,179.47,717.88,115.79
+ORD00670,2023-01-30,CUST8712,Emma Brown,West,Electronics,Laptop,1,668.38,668.38,124.18
+ORD00932,2023-01-30,CUST7676,Ava Smith,East,Sports,Running Shoes,4,546.58,2186.32,435.65
+ORD00626,2023-01-31,CUST6221,Charlotte Wilson,East,Books,Technical Manual,1,47.35,47.35,15.57
+ORD00900,2023-01-31,CUST8251,William Smith,North,Electronics,Tablet,1,506.47,506.47,175.44
+ORD00349,2023-01-31,CUST6488,Charlotte Rodriguez,North,Home & Kitchen,Mixer,1,390.64,390.64,107.62
+ORD00659,2023-02-01,CUST6556,Richard Moore,South,Sports,Running Shoes,2,323.86,647.72,174.26
+ORD00415,2023-02-01,CUST4963,Mia Thomas,West,Clothing,Sneakers,2,94.23,188.46,41.45
+ORD00490,2023-02-01,CUST8765,Olivia Moore,South,Clothing,Hoodie,4,67.78,271.12,83.91
+ORD00646,2023-02-03,CUST5889,David Williams,North,Electronics,Headphones,4,1490.92,5963.68,1086.98
+ORD00402,2023-02-05,CUST9226,Daniel Taylor,South,Electronics,Headphones,5,300.67,1503.35,521.47
+ORD00720,2023-02-06,CUST4163,John Jackson,South,Books,Biography,3,12.52,37.56,9.69
+ORD00187,2023-02-07,CUST5807,James Johnson,South,Electronics,Tablet,4,1403.39,5613.56,1420.66
+ORD00664,2023-02-07,CUST8526,Richard Taylor,North,Electronics,Tablet,1,1401.89,1401.89,402.92
+ORD00945,2023-02-07,CUST5599,Amelia Martin,South,Electronics,Smartphone,1,1477.18,1477.18,410.19
+ORD00237,2023-02-08,CUST3868,Charlotte Garcia,North,Books,Biography,1,17.45,17.45,5.23
+ORD00983,2023-02-09,CUST9946,James Hernandez,South,Home & Kitchen,Toaster,1,138.52,138.52,43.37
+ORD00583,2023-02-10,CUST8951,Joseph Moore,East,Sports,Bicycle,2,402.27,804.54,211.87
+ORD00492,2023-02-12,CUST1082,Daniel Martin,West,Sports,Running Shoes,2,758.64,1517.28,320.05
+ORD00320,2023-02-12,CUST8231,Harper Miller,West,Electronics,Camera,1,1253.6,1253.6,376.42
+ORD00162,2023-02-12,CUST8368,Daniel Miller,East,Sports,Football,2,411.07,822.14,280.8
+ORD00935,2023-02-12,CUST1016,Joseph Martin,East,Clothing,T-Shirt,1,23.12,23.12,7.73
+ORD00722,2023-02-13,CUST7643,Sophia Miller,West,Sports,Dumbbells,1,598.02,598.02,117.57
+ORD00506,2023-02-13,CUST4387,Thomas Lopez,West,Books,Biography,1,45.26,45.26,7.15
+ORD00435,2023-02-16,CUST5885,Isabella Anderson,East,Books,Technical Manual,1,49.82,49.82,10.89
+ORD00208,2023-02-16,CUST5336,James Jackson,West,Sports,Bicycle,3,43.62,130.86,42.9
+ORD00461,2023-02-16,CUST3689,Amelia Jones,West,Electronics,Tablet,1,935.74,935.74,175.46
+ORD00926,2023-02-16,CUST9052,John Hernandez,West,Clothing,Sneakers,1,18.25,18.25,4.66
+ORD00853,2023-02-16,CUST1087,Robert Taylor,West,Home & Kitchen,Vacuum Cleaner,1,276.72,276.72,48.83
+ORD00974,2023-02-17,CUST4098,Harper Martinez,South,Home & Kitchen,Coffee Maker,1,44.97,44.97,13.9
+ORD00330,2023-02-19,CUST1752,Sophia Anderson,North,Electronics,Smartphone,1,689.86,689.86,103.57
+ORD00635,2023-02-20,CUST4110,Isabella Anderson,West,Home & Kitchen,Toaster,1,198.01,198.01,46.43
+ORD00590,2023-02-20,CUST7002,Ava Martin,North,Electronics,Smartphone,1,1000.84,1000.84,335.96
+ORD00117,2023-02-20,CUST9138,Isabella Davis,East,Clothing,Hoodie,4,40.67,162.68,32.56
+ORD00084,2023-02-22,CUST5136,Amelia Brown,North,Books,Biography,1,12.96,12.96,3.58
+ORD00852,2023-02-23,CUST6453,Ava Thomas,East,Sports,Bicycle,3,774.42,2323.26,626.46
+ORD00470,2023-02-24,CUST1927,James Rodriguez,South,Home & Kitchen,Mixer,6,118.96,713.76,226.89
+ORD00428,2023-02-24,CUST2166,Amelia Miller,North,Books,Self-Help Book,4,21.93,87.72,14.11
+ORD00085,2023-02-24,CUST3485,William Jackson,East,Electronics,Smartphone,1,221.75,221.75,67.17
+ORD00964,2023-02-25,CUST7915,Mia Miller,South,Clothing,T-Shirt,1,61.11,61.11,17.33
+ORD00380,2023-02-27,CUST4811,Evelyn Davis,North,Sports,Football,1,20.53,20.53,6.85
+ORD00259,2023-02-27,CUST3295,Thomas Martinez,South,Sports,Tennis Racket,2,470.43,940.86,286.5
+ORD00373,2023-03-04,CUST2437,Robert Gonzalez,South,Books,Business Book,1,35.71,35.71,11.05
+ORD00135,2023-03-04,CUST8847,Richard Wilson,North,Books,Technical Manual,5,46.39,231.95,38.2
+ORD00681,2023-03-04,CUST2483,James Jones,North,Clothing,Hoodie,4,35.14,140.56,36.02
+ORD00293,2023-03-06,CUST3739,Charlotte Rodriguez,West,Home & Kitchen,Vacuum Cleaner,4,318.5,1274.0,283.11
+ORD00755,2023-03-06,CUST7108,Mia Anderson,West,Sports,Running Shoes,1,667.06,667.06,162.78
+ORD00252,2023-03-07,CUST9866,Emma Williams,West,Electronics,Tablet,1,642.86,642.86,195.3
+ORD00831,2023-03-07,CUST7668,Mia Williams,West,Clothing,Jeans,1,30.11,30.11,8.94
+ORD00827,2023-03-07,CUST4335,Charlotte Rodriguez,East,Clothing,Jacket,1,107.73,107.73,21.25
+ORD00725,2023-03-07,CUST2742,Sophia Thomas,South,Electronics,Smartphone,2,668.01,1336.02,417.24
+ORD00202,2023-03-09,CUST6067,Richard Thomas,West,Books,Self-Help Book,1,12.95,12.95,4.46
+ORD00185,2023-03-11,CUST6649,Ava Brown,East,Clothing,T-Shirt,1,62.56,62.56,13.62
+ORD00706,2023-03-11,CUST1195,Charlotte Brown,North,Books,Cookbook,7,18.78,131.46,27.17
+ORD00018,2023-03-12,CUST9727,William Jones,West,Sports,Dumbbells,2,226.74,453.48,147.15
+ORD00045,2023-03-13,CUST5573,Mia Taylor,West,Sports,Tennis Racket,1,752.6,752.6,130.25
+ORD00716,2023-03-13,CUST9849,Ava Smith,West,Books,Fiction Novel,5,32.69,163.45,55.08
+ORD00022,2023-03-14,CUST9423,Ava Rodriguez,West,Clothing,Dress,1,32.86,32.86,11.08
+ORD00574,2023-03-15,CUST9899,Amelia Garcia,South,Home & Kitchen,Vacuum Cleaner,2,335.59,671.18,117.05
+ORD00723,2023-03-15,CUST1604,William Thomas,North,Books,Self-Help Book,1,11.83,11.83,3.43
+ORD00034,2023-03-16,CUST1152,Joseph Martin,North,Electronics,Smart Watch,5,359.07,1795.35,364.53
+ORD00266,2023-03-16,CUST4082,Daniel Moore,South,Books,Business Book,3,44.78,134.34,29.1
+ORD00955,2023-03-16,CUST8184,Sophia Anderson,North,Electronics,Laptop,2,1379.24,2758.48,621.98
+ORD00475,2023-03-18,CUST4063,Olivia Taylor,North,Books,Fiction Novel,2,27.14,54.28,14.18
+ORD00369,2023-03-18,CUST1357,Michael Miller,West,Clothing,T-Shirt,1,137.19,137.19,43.33
+ORD00026,2023-03-19,CUST8260,Harper Brown,North,Sports,Yoga Mat,3,775.82,2327.46,780.34
+ORD00791,2023-03-21,CUST1308,Amelia Wilson,North,Clothing,T-Shirt,1,19.43,19.43,5.48
+ORD00679,2023-03-21,CUST8972,Sophia Jackson,West,Home & Kitchen,Air Fryer,6,61.62,369.72,88.38
+ORD00456,2023-03-22,CUST8521,Joseph Jackson,West,Electronics,Headphones,2,698.25,1396.5,242.63
+ORD00006,2023-03-22,CUST5803,Evelyn Lopez,South,Electronics,Laptop,1,1008.83,1008.83,307.3
+ORD00591,2023-03-23,CUST8668,Emma Lopez,West,Home & Kitchen,Mixer,1,46.86,46.86,12.81
+ORD00692,2023-03-23,CUST3327,Thomas Rodriguez,West,Sports,Yoga Mat,2,428.22,856.44,232.96
+ORD00007,2023-03-23,CUST4814,Sophia Gonzalez,East,Books,Technical Manual,1,43.36,43.36,7.91
+ORD00136,2023-03-24,CUST6277,Evelyn Jones,North,Clothing,Jacket,1,99.28,99.28,26.52
+ORD00031,2023-03-24,CUST4044,Michael Martin,North,Clothing,Sneakers,2,31.18,62.36,20.46
+ORD00757,2023-03-24,CUST7400,Olivia Martinez,North,Electronics,Smartphone,2,450.12,900.24,260.54
+ORD00718,2023-03-24,CUST8530,Isabella Miller,South,Sports,Yoga Mat,6,774.66,4647.96,1311.41
+ORD00799,2023-03-26,CUST6375,Amelia Brown,West,Home & Kitchen,Vacuum Cleaner,3,250.15,750.45,159.4
+ORD00521,2023-03-27,CUST5641,Evelyn Moore,West,Home & Kitchen,Coffee Maker,2,27.05,54.1,16.16
+ORD00898,2023-03-29,CUST5358,Mia Wilson,East,Clothing,Jeans,4,116.68,466.72,119.45
+ORD00802,2023-03-29,CUST2953,William Gonzalez,West,Sports,Yoga Mat,1,598.32,598.32,196.54
+ORD00355,2023-03-30,CUST8483,John Lopez,South,Home & Kitchen,Air Fryer,1,319.19,319.19,95.09
+ORD00771,2023-03-31,CUST9385,Richard Miller,West,Home & Kitchen,Air Fryer,1,251.9,251.9,85.31
+ORD00622,2023-03-31,CUST7262,Thomas Martin,South,Books,Business Book,1,32.92,32.92,7.75
+ORD00388,2023-04-01,CUST6500,Joseph Smith,East,Clothing,Jeans,1,108.58,108.58,23.9
+ORD00155,2023-04-01,CUST8155,Sophia Davis,West,Sports,Football,7,428.69,3000.83,687.65
+ORD00528,2023-04-01,CUST2049,Robert Davis,East,Electronics,Smart Watch,1,104.75,104.75,23.76
+ORD00928,2023-04-02,CUST3526,Isabella Wilson,South,Electronics,Smart Watch,2,1443.63,2887.26,537.87
+ORD00867,2023-04-02,CUST1336,James Garcia,West,Books,Cookbook,1,35.89,35.89,12.23
+ORD00610,2023-04-02,CUST2843,Charlotte Wilson,East,Home & Kitchen,Coffee Maker,3,145.28,435.84,117.14
+ORD00748,2023-04-03,CUST1260,Amelia Martinez,South,Books,Self-Help Book,2,39.89,79.78,12.36
+ORD00119,2023-04-03,CUST5835,David Wilson,South,Clothing,Jeans,4,121.18,484.72,157.68
+ORD00533,2023-04-03,CUST5661,Harper Jackson,East,Home & Kitchen,Toaster,8,109.86,878.88,301.11
+ORD00662,2023-04-05,CUST8270,Thomas Smith,West,Sports,Dumbbells,7,168.37,1178.59,394.51
+ORD00327,2023-04-06,CUST7600,Thomas Rodriguez,East,Books,Biography,2,23.09,46.18,6.95
+ORD00328,2023-04-06,CUST8511,Mia Williams,West,Clothing,Sneakers,2,126.35,252.7,62.91
+ORD00100,2023-04-06,CUST4681,Sophia Anderson,North,Clothing,Sneakers,1,140.91,140.91,29.36
+ORD00603,2023-04-08,CUST5921,Emma Jackson,West,Electronics,Laptop,1,1386.71,1386.71,300.75
+ORD00453,2023-04-08,CUST8091,Ava Thomas,East,Books,Business Book,2,43.56,87.12,22.8
+ORD00281,2023-04-08,CUST9653,Emma Davis,South,Sports,Football,4,231.45,925.8,309.99
+ORD00793,2023-04-09,CUST3028,Evelyn Miller,South,Clothing,Hoodie,2,62.46,124.92,21.01
+ORD00869,2023-04-09,CUST7020,Thomas Miller,West,Books,Biography,4,29.06,116.24,30.53
+ORD00426,2023-04-10,CUST8713,William Rodriguez,South,Home & Kitchen,Mixer,2,58.49,116.98,25.86
+ORD00953,2023-04-10,CUST1456,Amelia Wilson,North,Sports,Bicycle,1,749.35,749.35,238.37
+ORD00285,2023-04-11,CUST8161,Ava Williams,East,Sports,Running Shoes,2,764.79,1529.58,350.79
+ORD00110,2023-04-11,CUST2646,Joseph Garcia,East,Electronics,Laptop,1,520.34,520.34,83.89
+ORD00552,2023-04-12,CUST3676,Emma Miller,East,Books,Technical Manual,4,13.85,55.4,16.56
+ORD00549,2023-04-13,CUST5422,Ava Moore,West,Books,Business Book,2,15.83,31.66,10.82
+ORD00235,2023-04-13,CUST3252,John Moore,South,Books,Technical Manual,1,47.4,47.4,15.44
+ORD00383,2023-04-14,CUST6514,Isabella Hernandez,South,Clothing,Hoodie,2,143.07,286.14,88.24
+ORD00971,2023-04-14,CUST1343,William Gonzalez,North,Home & Kitchen,Coffee Maker,3,139.4,418.2,82.82
+ORD00786,2023-04-15,CUST4569,William Taylor,South,Clothing,Dress,5,97.81,489.05,154.68
+ORD00957,2023-04-15,CUST1914,Harper Johnson,East,Books,Biography,2,13.83,27.66,8.31
+ORD00895,2023-04-15,CUST1687,Thomas Brown,South,Electronics,Smartphone,3,1370.93,4112.79,746.09
+ORD00335,2023-04-15,CUST2690,David Lopez,East,Clothing,Sneakers,1,119.42,119.42,35.9
+ORD00351,2023-04-16,CUST2889,Ava Taylor,North,Electronics,Laptop,2,404.6,809.2,197.73
+ORD00676,2023-04-20,CUST6339,Harper Williams,East,Sports,Football,7,332.64,2328.48,541.81
+ORD00389,2023-04-21,CUST1020,Emma Gonzalez,West,Books,Business Book,3,45.38,136.14,33.85
+ORD00134,2023-04-22,CUST8405,Thomas Davis,North,Sports,Tennis Racket,1,377.27,377.27,129.33
+ORD00025,2023-04-22,CUST5073,James Miller,West,Clothing,Sneakers,2,39.77,79.54,19.29
+ORD00685,2023-04-23,CUST5623,John Davis,West,Sports,Football,5,507.67,2538.35,742.1
+ORD00907,2023-04-24,CUST1982,Mia Rodriguez,East,Electronics,Laptop,4,1147.01,4588.04,1551.99
+ORD00946,2023-04-24,CUST5544,Daniel Taylor,West,Clothing,Dress,1,41.16,41.16,12.26
+ORD00588,2023-04-24,CUST2577,Thomas Williams,North,Clothing,Jeans,1,132.92,132.92,25.31
+ORD00444,2023-04-24,CUST9095,William Williams,North,Electronics,Tablet,1,984.29,984.29,237.56
+ORD00248,2023-04-25,CUST2011,Harper Taylor,South,Sports,Running Shoes,6,136.88,821.28,177.09
+ORD00449,2023-04-26,CUST3171,Emma Garcia,North,Books,Self-Help Book,1,29.31,29.31,7.73
+ORD00482,2023-04-27,CUST7322,Robert Moore,East,Electronics,Smart Watch,3,1242.06,3726.18,838.36
+ORD00154,2023-04-28,CUST7636,John Hernandez,South,Sports,Football,2,668.98,1337.96,446.82
+ORD00878,2023-04-30,CUST1217,Olivia Thomas,West,Books,Technical Manual,3,48.63,145.89,39.45
+ORD00511,2023-05-02,CUST4773,Charlotte Hernandez,North,Books,Technical Manual,2,29.15,58.3,11.2
+ORD00488,2023-05-02,CUST9762,John Martin,North,Sports,Yoga Mat,1,566.69,566.69,93.23
+ORD00579,2023-05-03,CUST7484,Ava Smith,North,Sports,Bicycle,2,390.71,781.42,210.39
+ORD00832,2023-05-04,CUST9551,Daniel Taylor,East,Books,Fiction Novel,2,19.52,39.04,6.81
+ORD00863,2023-05-05,CUST7458,Mia Jackson,North,Home & Kitchen,Coffee Maker,2,35.83,71.66,17.35
+ORD00212,2023-05-06,CUST5382,Joseph Davis,South,Electronics,Laptop,3,470.81,1412.43,320.38
+ORD00897,2023-05-06,CUST4307,Joseph Wilson,North,Clothing,Sneakers,1,61.08,61.08,15.33
+ORD00919,2023-05-06,CUST9970,Mia Williams,North,Books,Biography,3,32.92,98.76,25.99
+ORD00338,2023-05-07,CUST7291,Mia Wilson,East,Clothing,Jeans,3,52.39,157.17,26.22
+ORD00130,2023-05-09,CUST4362,Michael Moore,South,Sports,Dumbbells,2,654.18,1308.36,257.22
+ORD00975,2023-05-10,CUST9327,Daniel Thomas,South,Electronics,Headphones,1,1196.95,1196.95,326.74
+ORD00133,2023-05-10,CUST7897,Thomas Brown,North,Books,Biography,1,41.12,41.12,10.39
+ORD00905,2023-05-10,CUST9527,Harper Martinez,South,Electronics,Smart Watch,2,850.09,1700.18,432.3
+ORD00083,2023-05-10,CUST9042,Sophia Smith,East,Books,Biography,1,27.62,27.62,5.16
+ORD00050,2023-05-11,CUST4143,Charlotte Gonzalez,South,Sports,Running Shoes,1,254.74,254.74,66.13
+ORD00168,2023-05-11,CUST9624,Michael Wilson,East,Electronics,Tablet,1,497.86,497.86,169.39
+ORD00856,2023-05-11,CUST9179,Robert Lopez,West,Home & Kitchen,Toaster,1,254.85,254.85,77.04
+ORD00152,2023-05-13,CUST7229,Harper Davis,East,Electronics,Headphones,1,1299.56,1299.56,205.93
+ORD00890,2023-05-13,CUST3839,James Garcia,West,Electronics,Headphones,1,1417.43,1417.43,352.58
+ORD00204,2023-05-13,CUST8088,Thomas Johnson,North,Sports,Dumbbells,4,257.22,1028.88,187.66
+ORD00608,2023-05-14,CUST3209,Amelia Moore,South,Books,Biography,1,36.09,36.09,6.83
+ORD00039,2023-05-14,CUST5291,Olivia Anderson,West,Sports,Yoga Mat,3,107.26,321.78,109.09
+ORD00912,2023-05-14,CUST8802,James Anderson,North,Home & Kitchen,Mixer,1,222.35,222.35,59.51
+ORD00141,2023-05-14,CUST1982,Daniel Moore,East,Electronics,Headphones,6,562.72,3376.32,955.73
+ORD00476,2023-05-14,CUST3636,Daniel Rodriguez,North,Home & Kitchen,Vacuum Cleaner,8,291.13,2329.04,421.47
+ORD00724,2023-05-14,CUST1235,Olivia Johnson,East,Electronics,Headphones,3,936.28,2808.84,890.6
+ORD00451,2023-05-14,CUST8914,Amelia Brown,West,Books,Fiction Novel,3,12.53,37.59,10.56
+ORD00250,2023-05-16,CUST9409,Charlotte Anderson,North,Sports,Football,4,544.76,2179.04,461.16
+ORD00759,2023-05-16,CUST8764,Mia Wilson,West,Electronics,Tablet,4,324.14,1296.56,200.2
+ORD00336,2023-05-17,CUST3340,Michael Taylor,North,Sports,Bicycle,1,148.01,148.01,32.6
+ORD00629,2023-05-18,CUST9230,Evelyn Thomas,East,Clothing,Sneakers,1,81.35,81.35,14.44
+ORD00566,2023-05-20,CUST6634,Isabella Thomas,North,Books,Biography,2,21.98,43.96,13.33
+ORD00012,2023-05-22,CUST9348,Amelia Williams,North,Electronics,Smartphone,6,959.8,5758.8,1776.11
+ORD00242,2023-05-24,CUST8822,David Davis,North,Home & Kitchen,Vacuum Cleaner,6,113.32,679.92,204.49
+ORD00273,2023-05-24,CUST9954,Amelia Garcia,North,Sports,Yoga Mat,4,674.47,2697.88,444.79
+ORD00500,2023-05-24,CUST9824,James Rodriguez,North,Electronics,Laptop,7,1281.9,8973.3,2479.55
+ORD00125,2023-05-24,CUST1742,Emma Martinez,West,Electronics,Laptop,1,390.46,390.46,100.55
+ORD00934,2023-05-26,CUST7116,Harper Garcia,South,Sports,Football,2,769.85,1539.7,401.91
+ORD00306,2023-05-26,CUST6707,Isabella Hernandez,West,Clothing,Dress,6,80.2,481.2,118.01
+ORD00382,2023-05-26,CUST2817,Thomas Lopez,North,Home & Kitchen,Mixer,3,378.22,1134.66,259.97
+ORD00918,2023-05-26,CUST7910,Emma Martinez,East,Clothing,Jeans,5,125.58,627.9,155.57
+ORD00113,2023-05-27,CUST4804,Joseph Rodriguez,West,Home & Kitchen,Mixer,5,28.52,142.6,44.34
+ORD00775,2023-05-28,CUST4404,Isabella Thomas,East,Electronics,Smart Watch,3,1146.37,3439.11,576.7
+ORD00283,2023-05-28,CUST7525,Michael Martinez,South,Sports,Dumbbells,1,462.02,462.02,147.79
+ORD00220,2023-05-28,CUST4261,Evelyn Taylor,West,Sports,Yoga Mat,4,55.34,221.36,39.27
+ORD00505,2023-05-30,CUST8921,Mia Johnson,South,Books,Business Book,3,12.51,37.53,8.4
+ORD00131,2023-06-01,CUST1046,Robert Jones,South,Sports,Tennis Racket,2,642.84,1285.68,221.12
+ORD00613,2023-06-01,CUST5713,John Hernandez,North,Home & Kitchen,Vacuum Cleaner,2,201.7,403.4,87.29
+ORD00986,2023-06-02,CUST7512,Ava Davis,South,Books,Business Book,2,30.63,61.26,18.82
+ORD00550,2023-06-03,CUST8749,John Garcia,West,Books,Business Book,3,49.82,149.46,47.81
+ORD00858,2023-06-04,CUST8208,Emma Miller,South,Electronics,Smartphone,2,315.55,631.1,154.02
+ORD00429,2023-06-04,CUST3250,James Hernandez,West,Sports,Football,1,131.71,131.71,42.47
+ORD00106,2023-06-05,CUST9115,Emma Jones,East,Electronics,Headphones,1,194.58,194.58,64.62
+ORD00917,2023-06-06,CUST2929,Mia Martinez,East,Home & Kitchen,Toaster,1,207.22,207.22,63.87
+ORD00246,2023-06-06,CUST8454,Evelyn Lopez,West,Sports,Football,5,610.73,3053.65,947.85
+ORD00158,2023-06-06,CUST2234,Olivia Thomas,West,Sports,Running Shoes,3,370.15,1110.45,371.81
+ORD00271,2023-06-06,CUST4214,David Davis,West,Sports,Dumbbells,4,409.46,1637.84,460.1
+ORD00440,2023-06-06,CUST4366,John Martinez,West,Electronics,Camera,1,804.45,804.45,220.87
+ORD00207,2023-06-07,CUST3804,Evelyn Martin,East,Sports,Yoga Mat,1,663.68,663.68,103.32
+ORD00868,2023-06-07,CUST2975,Isabella Thomas,West,Home & Kitchen,Mixer,1,251.32,251.32,55.75
+ORD00477,2023-06-07,CUST6285,Evelyn Johnson,East,Books,Self-Help Book,1,32.01,32.01,5.27
+ORD00345,2023-06-09,CUST9788,David Gonzalez,North,Home & Kitchen,Mixer,1,189.06,189.06,64.41
+ORD00147,2023-06-11,CUST7062,Isabella Hernandez,North,Electronics,Smartphone,2,278.24,556.48,152.23
+ORD00210,2023-06-11,CUST8202,Charlotte Thomas,West,Clothing,Jacket,1,96.9,96.9,20.59
+ORD00625,2023-06-11,CUST6201,Michael Moore,North,Clothing,Jacket,2,128.34,256.68,45.97
+ORD00004,2023-06-13,CUST7924,David Rodriguez,South,Clothing,Jacket,2,28.8,57.6,13.02
+ORD00194,2023-06-13,CUST1510,William Martin,West,Electronics,Smartphone,2,147.49,294.98,90.18
+ORD00763,2023-06-14,CUST9770,Isabella Garcia,South,Clothing,Jeans,1,47.12,47.12,7.46
+ORD00096,2023-06-14,CUST6403,Charlotte Thomas,East,Books,Self-Help Book,2,11.47,22.94,3.85
+ORD00512,2023-06-15,CUST7732,John Davis,North,Clothing,Dress,2,94.97,189.94,33.61
+ORD00391,2023-06-16,CUST8393,Michael Johnson,East,Electronics,Tablet,8,428.64,3429.12,586.19
+ORD00416,2023-06-17,CUST5237,Michael Martinez,North,Books,Fiction Novel,2,16.52,33.04,8.74
+ORD00639,2023-06-17,CUST3024,Michael Brown,West,Home & Kitchen,Blender,1,221.43,221.43,50.22
+ORD00859,2023-06-17,CUST8653,Charlotte Brown,West,Electronics,Headphones,2,566.95,1133.9,330.88
+ORD00069,2023-06-17,CUST6096,Sophia Jackson,North,Home & Kitchen,Air Fryer,1,279.01,279.01,95.32
+ORD00901,2023-06-18,CUST8111,Emma Gonzalez,North,Clothing,Dress,1,22.8,22.8,6.3
+ORD00091,2023-06-19,CUST6039,Evelyn Jackson,East,Books,Fiction Novel,1,28.75,28.75,6.06
+ORD00595,2023-06-20,CUST3955,Harper Gonzalez,East,Clothing,Dress,4,149.79,599.16,142.96
+ORD00882,2023-06-20,CUST3497,Joseph Thomas,West,Electronics,Headphones,3,898.58,2695.74,512.91
+ORD00976,2023-06-21,CUST9333,Richard Taylor,East,Books,Self-Help Book,1,28.57,28.57,6.12
+ORD00516,2023-06-21,CUST6614,Joseph Martin,North,Clothing,Sneakers,1,67.04,67.04,11.51
+ORD00484,2023-06-21,CUST9814,Harper Smith,North,Clothing,Hoodie,2,99.98,199.96,38.52
+ORD00846,2023-06-22,CUST1815,Richard Martin,West,Sports,Tennis Racket,2,136.42,272.84,93.2
+ORD00803,2023-06-22,CUST2060,Mia Miller,East,Clothing,Dress,2,128.94,257.88,59.53
+ORD00696,2023-06-23,CUST1845,Isabella Martin,North,Home & Kitchen,Vacuum Cleaner,2,55.94,111.88,28.1
+ORD00531,2023-06-23,CUST1590,Mia Davis,North,Clothing,T-Shirt,4,149.57,598.28,183.03
+ORD00847,2023-06-24,CUST2922,John Taylor,West,Books,Technical Manual,1,29.77,29.77,5.8
+ORD00515,2023-06-24,CUST4594,Charlotte Martin,South,Sports,Dumbbells,1,506.11,506.11,127.62
+ORD00112,2023-06-24,CUST3868,Michael Martin,West,Sports,Bicycle,1,207.85,207.85,69.12
+ORD00562,2023-06-24,CUST1468,Emma Lopez,East,Books,Biography,1,49.0,49.0,12.65
+ORD00447,2023-06-24,CUST6384,Mia Anderson,East,Electronics,Tablet,7,1231.7,8621.9,1608.62
+ORD00342,2023-06-26,CUST8717,Michael Smith,North,Electronics,Tablet,2,362.83,725.66,242.74
+ORD00088,2023-06-27,CUST2229,Olivia Smith,West,Books,Technical Manual,2,33.75,67.5,14.06
+ORD00844,2023-06-27,CUST6367,Isabella Miller,North,Books,Cookbook,6,17.28,103.68,33.72
+ORD00698,2023-06-28,CUST3476,Joseph Lopez,South,Home & Kitchen,Mixer,2,113.57,227.14,42.28
+ORD00970,2023-06-28,CUST6567,Harper Davis,South,Clothing,T-Shirt,2,38.77,77.54,15.69
+ORD00545,2023-06-28,CUST8490,Sophia Taylor,West,Home & Kitchen,Mixer,2,28.16,56.32,16.04
+ORD00753,2023-06-29,CUST2097,Harper Miller,South,Home & Kitchen,Coffee Maker,2,227.36,454.72,127.23
+ORD00468,2023-07-02,CUST9255,Harper Hernandez,North,Home & Kitchen,Air Fryer,4,205.14,820.56,216.73
+ORD00779,2023-07-03,CUST9059,Ava Smith,North,Home & Kitchen,Vacuum Cleaner,3,397.87,1193.61,194.97
+ORD00277,2023-07-03,CUST2753,Sophia Taylor,South,Clothing,Jeans,3,98.67,296.01,59.35
+ORD00525,2023-07-03,CUST7065,Harper Moore,West,Home & Kitchen,Toaster,4,241.62,966.48,294.62
+ORD00430,2023-07-04,CUST2324,Amelia Hernandez,South,Home & Kitchen,Mixer,1,46.76,46.76,11.24
+ORD00861,2023-07-04,CUST3757,Thomas Rodriguez,South,Sports,Yoga Mat,3,430.29,1290.87,340.99
+ORD00652,2023-07-04,CUST4812,Isabella Miller,North,Electronics,Laptop,2,724.08,1448.16,447.98
+ORD00145,2023-07-04,CUST5477,Isabella Hernandez,East,Electronics,Smartphone,1,1311.3,1311.3,345.22
+ORD00171,2023-07-05,CUST3712,Joseph Johnson,West,Home & Kitchen,Mixer,3,294.84,884.52,304.2
+ORD00095,2023-07-05,CUST8141,Amelia Williams,West,Home & Kitchen,Vacuum Cleaner,3,149.99,449.97,127.8
+ORD00674,2023-07-07,CUST6412,David Anderson,West,Electronics,Laptop,2,739.23,1478.46,325.69
+ORD00314,2023-07-07,CUST7116,William Taylor,West,Books,Self-Help Book,6,15.51,93.06,21.1
+ORD00709,2023-07-09,CUST2816,Olivia Rodriguez,East,Books,Technical Manual,1,47.45,47.45,13.18
+ORD00586,2023-07-09,CUST1306,Evelyn Lopez,South,Home & Kitchen,Mixer,1,48.75,48.75,16.74
+ORD00287,2023-07-10,CUST7227,Michael Martin,East,Clothing,Hoodie,2,24.92,49.84,10.15
+ORD00315,2023-07-10,CUST8973,Harper Garcia,South,Books,Cookbook,4,15.61,62.44,13.29
+ORD00877,2023-07-11,CUST4458,Olivia Williams,East,Electronics,Headphones,3,824.85,2474.55,374.08
+ORD00973,2023-07-14,CUST4140,Harper Gonzalez,East,Home & Kitchen,Air Fryer,3,186.08,558.24,154.76
+ORD00129,2023-07-14,CUST3001,Joseph Williams,South,Sports,Yoga Mat,1,59.45,59.45,12.88
+ORD00394,2023-07-14,CUST7705,Harper Moore,East,Home & Kitchen,Toaster,3,114.08,342.24,54.73
+ORD00880,2023-07-15,CUST2833,John Miller,North,Clothing,Sneakers,1,102.56,102.56,28.71
+ORD00707,2023-07-17,CUST1557,John Martin,North,Electronics,Smart Watch,1,1002.08,1002.08,317.75
+ORD00630,2023-07-17,CUST4707,Emma Wilson,North,Home & Kitchen,Vacuum Cleaner,1,108.46,108.46,30.83
+ORD00656,2023-07-18,CUST6415,David Thomas,West,Electronics,Camera,1,246.84,246.84,44.7
+ORD00734,2023-07-18,CUST2846,William Thomas,West,Clothing,Jeans,2,105.47,210.94,33.46
+ORD00157,2023-07-18,CUST6724,Mia Jones,South,Electronics,Smartphone,3,421.15,1263.45,233.36
+ORD00494,2023-07-18,CUST2877,Olivia Jackson,North,Sports,Football,1,522.85,522.85,86.08
+ORD00310,2023-07-22,CUST8365,Daniel Wilson,West,Electronics,Camera,1,361.45,361.45,74.34
+ORD00174,2023-07-24,CUST3267,Robert Johnson,West,Home & Kitchen,Air Fryer,1,375.36,375.36,109.71
+ORD00381,2023-07-26,CUST3137,David Garcia,East,Electronics,Laptop,1,264.18,264.18,76.86
+ORD00233,2023-07-26,CUST9824,Robert Moore,East,Clothing,T-Shirt,2,98.12,196.24,52.47
+ORD00517,2023-07-27,CUST9564,Thomas Wilson,South,Sports,Yoga Mat,1,158.39,158.39,52.32
+ORD00624,2023-07-27,CUST3262,Isabella Taylor,South,Books,Business Book,2,36.25,72.5,19.07
+ORD00631,2023-07-27,CUST4351,Michael Garcia,West,Sports,Football,3,556.53,1669.59,539.87
+ORD00848,2023-07-28,CUST4121,Robert Martinez,West,Books,Business Book,8,27.25,218.0,41.71
+ORD00033,2023-07-29,CUST6147,Ava Rodriguez,West,Clothing,Hoodie,1,102.14,102.14,24.66
+ORD00323,2023-07-31,CUST1972,Daniel Lopez,East,Sports,Running Shoes,3,151.33,453.99,156.99
+ORD00996,2023-07-31,CUST3128,James Martinez,West,Books,Business Book,1,34.15,34.15,11.54
+ORD00653,2023-08-01,CUST7793,Charlotte Johnson,East,Home & Kitchen,Air Fryer,2,327.27,654.54,125.98
+ORD00988,2023-08-03,CUST8187,Joseph Moore,North,Home & Kitchen,Coffee Maker,2,241.57,483.14,84.87
+ORD00431,2023-08-03,CUST3762,Daniel Garcia,West,Electronics,Smartphone,1,941.0,941.0,260.37
+ORD00437,2023-08-05,CUST1359,Daniel Taylor,South,Electronics,Tablet,1,1081.11,1081.11,333.44
+ORD00151,2023-08-05,CUST3248,Robert Martinez,East,Electronics,Laptop,5,771.21,3856.05,910.53
+ORD00403,2023-08-05,CUST4157,William Johnson,West,Electronics,Camera,2,681.32,1362.64,476.18
+ORD00065,2023-08-05,CUST8449,David Hernandez,West,Home & Kitchen,Vacuum Cleaner,1,119.6,119.6,19.9
+ORD00337,2023-08-07,CUST3480,Charlotte Martin,West,Clothing,T-Shirt,4,136.04,544.16,96.86
+ORD00417,2023-08-08,CUST4626,Ava Miller,East,Books,Self-Help Book,1,10.8,10.8,3.31
+ORD00796,2023-08-08,CUST9260,Amelia Lopez,South,Books,Technical Manual,4,48.31,193.24,35.98
+ORD00849,2023-08-09,CUST5636,James Wilson,South,Books,Business Book,2,11.15,22.3,7.7
+ORD00744,2023-08-10,CUST8757,Joseph Rodriguez,North,Books,Technical Manual,2,44.9,89.8,17.92
+ORD00602,2023-08-11,CUST2264,David Thomas,South,Books,Technical Manual,1,38.11,38.11,11.96
+ORD00247,2023-08-12,CUST5054,Evelyn Williams,West,Sports,Bicycle,2,302.19,604.38,201.53
+ORD00068,2023-08-12,CUST8619,Robert Lopez,South,Sports,Running Shoes,4,771.71,3086.84,906.52
+ORD00318,2023-08-14,CUST5785,Emma Rodriguez,South,Sports,Tennis Racket,1,151.2,151.2,36.51
+ORD00739,2023-08-14,CUST2204,Amelia Jackson,West,Electronics,Headphones,2,260.16,520.32,174.61
+ORD00498,2023-08-15,CUST8145,Robert Lopez,South,Home & Kitchen,Vacuum Cleaner,1,198.57,198.57,44.03
+ORD00368,2023-08-16,CUST3141,James Gonzalez,East,Electronics,Smart Watch,5,899.87,4499.35,1500.47
+ORD00459,2023-08-17,CUST8445,David Moore,West,Home & Kitchen,Mixer,1,194.7,194.7,33.0
+ORD00354,2023-08-17,CUST9450,Emma Gonzalez,North,Books,Cookbook,1,40.94,40.94,8.68
+ORD00255,2023-08-17,CUST1056,John Martinez,West,Sports,Football,1,434.91,434.91,136.85
+ORD00144,2023-08-20,CUST8030,Harper Martin,North,Sports,Bicycle,1,666.98,666.98,135.72
+ORD00279,2023-08-20,CUST5914,Michael Johnson,North,Books,Biography,3,25.09,75.27,18.46
+ORD00952,2023-08-20,CUST7943,Michael Davis,South,Clothing,Jacket,3,56.96,170.88,47.03
+ORD00790,2023-08-21,CUST6036,William Miller,South,Electronics,Headphones,5,1051.69,5258.45,1613.32
+ORD00487,2023-08-22,CUST5237,Charlotte Gonzalez,West,Books,Biography,1,22.66,22.66,5.16
+ORD00948,2023-08-22,CUST9570,Robert Miller,North,Sports,Running Shoes,5,217.28,1086.4,284.66
+ORD00899,2023-08-22,CUST3260,Charlotte Wilson,West,Books,Self-Help Book,1,41.78,41.78,9.29
+ORD00980,2023-08-24,CUST1674,Joseph Taylor,East,Books,Biography,2,28.7,57.4,13.3
+ORD00738,2023-08-24,CUST2804,David Davis,North,Clothing,Hoodie,4,70.7,282.8,53.73
+ORD00080,2023-08-25,CUST2976,James Hernandez,North,Sports,Bicycle,1,164.42,164.42,31.78
+ORD00806,2023-08-25,CUST3205,John Brown,North,Electronics,Headphones,3,1033.26,3099.78,1067.61
+ORD00760,2023-08-26,CUST9513,David Wilson,East,Home & Kitchen,Vacuum Cleaner,3,247.51,742.53,214.87
+ORD00089,2023-08-26,CUST5720,Isabella Anderson,North,Clothing,Jacket,4,121.36,485.44,133.5
+ORD00958,2023-08-27,CUST1173,Joseph Gonzalez,West,Books,Self-Help Book,1,34.77,34.77,7.58
+ORD00804,2023-08-27,CUST7958,Amelia Rodriguez,East,Books,Cookbook,2,29.03,58.06,15.71
+ORD00612,2023-08-28,CUST4271,Mia Jones,North,Electronics,Camera,3,129.08,387.24,131.58
+ORD00891,2023-08-29,CUST4431,Harper Johnson,North,Home & Kitchen,Toaster,3,158.89,476.67,86.62
+ORD00737,2023-08-29,CUST8287,Daniel Jackson,East,Books,Business Book,1,39.88,39.88,13.15
+ORD00177,2023-08-30,CUST7326,Michael Lopez,South,Electronics,Tablet,3,1399.7,4199.1,1334.62
+ORD00850,2023-08-30,CUST8388,Ava Lopez,West,Electronics,Laptop,2,729.88,1459.76,473.38
+ORD00027,2023-08-31,CUST3724,Charlotte Thomas,West,Clothing,Sneakers,1,136.83,136.83,25.03
+ORD00322,2023-08-31,CUST4438,Daniel Lopez,West,Clothing,Dress,3,33.8,101.4,19.4
+ORD00409,2023-09-01,CUST1807,Amelia Rodriguez,East,Electronics,Tablet,5,1235.21,6176.05,1300.74
+ORD00731,2023-09-02,CUST3859,Evelyn Johnson,South,Books,Self-Help Book,1,48.01,48.01,13.22
+ORD00346,2023-09-02,CUST1948,Ava Williams,West,Electronics,Headphones,2,937.83,1875.66,301.99
+ORD00828,2023-09-02,CUST2860,William Miller,North,Clothing,Jacket,1,77.66,77.66,20.34
+ORD00967,2023-09-02,CUST8876,David Gonzalez,South,Books,Business Book,3,43.04,129.12,19.54
+ORD00268,2023-09-03,CUST6269,Isabella Gonzalez,West,Sports,Bicycle,3,300.22,900.66,182.21
+ORD00263,2023-09-04,CUST4692,Isabella Jones,West,Electronics,Smart Watch,1,648.38,648.38,151.27
+ORD00455,2023-09-04,CUST6421,Robert Johnson,South,Sports,Bicycle,1,315.34,315.34,98.83
+ORD00747,2023-09-04,CUST2361,Harper Smith,West,Clothing,Jeans,1,63.38,63.38,12.54
+ORD00300,2023-09-05,CUST5139,William Wilson,West,Electronics,Headphones,1,1486.52,1486.52,365.46
+ORD00182,2023-09-05,CUST3352,Isabella Wilson,North,Sports,Tennis Racket,1,207.64,207.64,48.45
+ORD00077,2023-09-05,CUST7658,Amelia Moore,South,Books,Technical Manual,3,38.47,115.41,27.66
+ORD00292,2023-09-06,CUST9537,Olivia Gonzalez,South,Clothing,Jacket,1,55.65,55.65,13.84
+ORD00234,2023-09-06,CUST1831,Thomas Davis,South,Electronics,Laptop,2,649.29,1298.58,381.1
+ORD00356,2023-09-06,CUST8600,Mia Jackson,West,Clothing,Hoodie,2,136.56,273.12,82.51
+ORD00816,2023-09-08,CUST5056,Ava Martinez,North,Electronics,Tablet,2,215.98,431.96,79.46
+ORD00693,2023-09-09,CUST8740,Michael Moore,East,Sports,Yoga Mat,2,724.8,1449.6,372.56
+ORD00357,2023-09-09,CUST3466,John Wilson,North,Clothing,Dress,1,61.77,61.77,19.64
+ORD00634,2023-09-09,CUST9498,Harper Gonzalez,North,Sports,Football,2,422.58,845.16,233.37
+ORD00294,2023-09-10,CUST9123,Evelyn Martin,South,Books,Fiction Novel,1,15.42,15.42,2.33
+ORD00032,2023-09-10,CUST1651,Evelyn Williams,West,Sports,Running Shoes,1,427.77,427.77,144.13
+ORD00632,2023-09-10,CUST8005,Richard Johnson,West,Home & Kitchen,Vacuum Cleaner,4,254.31,1017.24,303.64
+ORD00067,2023-09-11,CUST4266,John Martin,South,Clothing,Jeans,1,78.93,78.93,13.65
+ORD00058,2023-09-11,CUST5543,Thomas Thomas,South,Home & Kitchen,Vacuum Cleaner,1,54.06,54.06,11.2
+ORD00256,2023-09-11,CUST8546,Mia Jones,East,Clothing,Hoodie,2,118.34,236.68,37.03
+ORD00954,2023-09-11,CUST2766,Amelia Davis,East,Electronics,Tablet,5,803.53,4017.65,792.88
+ORD00873,2023-09-12,CUST9570,Charlotte Martinez,North,Sports,Yoga Mat,2,735.5,1471.0,371.7
+ORD00575,2023-09-12,CUST7304,Joseph Davis,North,Clothing,Sneakers,4,114.27,457.08,77.15
+ORD00374,2023-09-13,CUST9907,John Gonzalez,East,Books,Self-Help Book,3,41.26,123.78,27.08
+ORD00541,2023-09-13,CUST6833,William Brown,North,Electronics,Camera,6,1435.88,8615.28,2141.18
+ORD00197,2023-09-13,CUST2858,John Garcia,West,Sports,Football,3,732.56,2197.68,381.41
+ORD00056,2023-09-13,CUST2988,Joseph Jones,West,Sports,Running Shoes,5,484.45,2422.25,823.58
+ORD00568,2023-09-13,CUST3675,Richard Gonzalez,South,Home & Kitchen,Blender,2,183.34,366.68,72.57
+ORD00559,2023-09-15,CUST2311,James Garcia,West,Electronics,Laptop,3,142.5,427.5,139.25
+ORD00097,2023-09-16,CUST6296,Sophia Gonzalez,North,Sports,Football,2,342.33,684.66,128.39
+ORD00838,2023-09-19,CUST5929,Michael Davis,East,Clothing,Jeans,1,138.65,138.65,38.3
+ORD00537,2023-09-22,CUST2106,Richard Davis,South,Home & Kitchen,Vacuum Cleaner,4,383.29,1533.16,388.35
+ORD00076,2023-09-22,CUST6576,Robert Martin,East,Sports,Yoga Mat,3,422.97,1268.91,238.82
+ORD00553,2023-09-24,CUST6914,Mia Moore,East,Home & Kitchen,Blender,2,179.41,358.82,79.02
+ORD00198,2023-09-24,CUST8311,James Martin,East,Books,Business Book,4,14.91,59.64,19.12
+ORD00046,2023-09-25,CUST3925,Daniel Rodriguez,North,Electronics,Smart Watch,3,680.12,2040.36,603.35
+ORD00015,2023-09-27,CUST9201,Olivia Taylor,North,Home & Kitchen,Mixer,1,215.37,215.37,40.87
+ORD00399,2023-09-27,CUST4706,Robert Jackson,North,Clothing,Hoodie,3,105.11,315.33,52.7
+ORD00857,2023-09-28,CUST9470,David Wilson,South,Home & Kitchen,Mixer,1,397.96,397.96,120.48
+ORD00601,2023-09-29,CUST7014,Daniel Davis,South,Home & Kitchen,Toaster,1,59.46,59.46,13.67
+ORD00628,2023-10-01,CUST4783,Evelyn Davis,South,Electronics,Tablet,3,165.24,495.72,151.67
+ORD00411,2023-10-03,CUST7828,Evelyn Williams,South,Books,Business Book,1,46.54,46.54,10.77
+ORD00009,2023-10-04,CUST4598,David Johnson,South,Electronics,Tablet,2,631.69,1263.38,206.23
+ORD00741,2023-10-04,CUST4313,David Jones,North,Sports,Yoga Mat,2,238.87,477.74,82.28
+ORD00059,2023-10-06,CUST6502,David Moore,North,Clothing,Jeans,1,46.22,46.22,13.35
+ORD00563,2023-10-06,CUST9987,Joseph Jones,South,Sports,Running Shoes,1,376.1,376.1,112.75
+ORD00936,2023-10-07,CUST5110,Richard Lopez,South,Sports,Running Shoes,1,239.42,239.42,43.64
+ORD00231,2023-10-08,CUST5715,Sophia Jackson,West,Books,Cookbook,3,48.18,144.54,44.94
+ORD00627,2023-10-08,CUST3489,James Brown,South,Clothing,T-Shirt,2,117.93,235.86,64.25
+ORD00834,2023-10-09,CUST8200,Charlotte Rodriguez,North,Books,Self-Help Book,1,24.99,24.99,8.49
+ORD00206,2023-10-09,CUST3050,Isabella Martin,North,Sports,Bicycle,1,151.54,151.54,51.27
+ORD00160,2023-10-09,CUST1920,Mia Taylor,North,Home & Kitchen,Vacuum Cleaner,3,194.47,583.41,94.15
+ORD00649,2023-10-09,CUST6393,Thomas Wilson,South,Clothing,Dress,3,22.85,68.55,18.12
+ORD00600,2023-10-10,CUST9376,Harper Jackson,South,Electronics,Laptop,1,717.54,717.54,130.03
+ORD00408,2023-10-10,CUST7602,William Martin,West,Electronics,Headphones,1,1339.88,1339.88,289.81
+ORD00710,2023-10-11,CUST7995,David Rodriguez,South,Electronics,Tablet,3,1176.8,3530.4,799.85
+ORD00422,2023-10-11,CUST5278,Isabella Miller,South,Sports,Dumbbells,3,721.76,2165.28,673.59
+ORD00830,2023-10-12,CUST3883,Emma Thomas,North,Electronics,Laptop,2,505.16,1010.32,211.76
+ORD00697,2023-10-12,CUST5129,William Martin,East,Home & Kitchen,Toaster,1,30.33,30.33,5.23
+ORD00645,2023-10-12,CUST4401,Emma Garcia,South,Electronics,Camera,1,556.08,556.08,99.58
+ORD00794,2023-10-12,CUST6698,Mia Garcia,South,Sports,Running Shoes,2,73.3,146.6,46.02
+ORD00944,2023-10-15,CUST6862,James Williams,East,Clothing,Jeans,4,147.32,589.28,202.39
+ORD00410,2023-10-15,CUST9054,Sophia Davis,South,Home & Kitchen,Mixer,1,191.17,191.17,60.25
+ORD00376,2023-10-15,CUST1959,Amelia Taylor,East,Sports,Dumbbells,1,779.7,779.7,132.57
+ORD00730,2023-10-18,CUST7819,Amelia Jones,South,Clothing,Hoodie,1,51.58,51.58,12.38
+ORD00669,2023-10-18,CUST5011,Olivia Williams,East,Sports,Tennis Racket,1,441.65,441.65,70.73
+ORD00647,2023-10-19,CUST3906,Joseph Jackson,East,Electronics,Laptop,2,1164.34,2328.68,499.65
+ORD00161,2023-10-21,CUST2257,Michael Martin,West,Books,Self-Help Book,1,32.17,32.17,9.92
+ORD00999,2023-10-22,CUST8476,Mia Martinez,West,Sports,Dumbbells,6,343.74,2062.44,383.44
+ORD00114,2023-10-22,CUST9955,Olivia Williams,West,Home & Kitchen,Air Fryer,4,137.18,548.72,187.88
+ORD00218,2023-10-23,CUST2204,Richard Taylor,West,Sports,Tennis Racket,3,663.74,1991.22,546.89
+ORD00703,2023-10-23,CUST8353,Richard Hernandez,North,Electronics,Smart Watch,1,974.27,974.27,332.46
+ORD00777,2023-10-24,CUST9037,Emma Martinez,East,Books,Self-Help Book,1,39.59,39.59,7.72
+ORD00783,2023-10-24,CUST5778,Thomas Williams,South,Clothing,T-Shirt,1,95.83,95.83,17.58
+ORD00570,2023-10-24,CUST2808,Joseph Martin,West,Home & Kitchen,Mixer,1,258.53,258.53,48.49
+ORD00238,2023-10-24,CUST1613,John Martinez,North,Home & Kitchen,Toaster,1,195.38,195.38,54.37
+ORD00232,2023-10-25,CUST1689,Isabella Williams,East,Books,Technical Manual,2,20.26,40.52,9.96
+ORD00567,2023-10-27,CUST4788,John Moore,East,Clothing,Sneakers,1,134.09,134.09,31.84
+ORD00324,2023-10-27,CUST5740,Daniel Rodriguez,North,Clothing,Sneakers,1,139.03,139.03,48.45
+ORD00896,2023-10-27,CUST8233,Thomas Thomas,North,Clothing,Hoodie,1,64.1,64.1,20.12
+ORD00480,2023-10-28,CUST4579,Evelyn Taylor,West,Sports,Bicycle,2,26.87,53.74,15.25
+ORD00695,2023-10-29,CUST5738,Olivia Johnson,East,Sports,Tennis Racket,1,67.91,67.91,16.61
+ORD00684,2023-10-29,CUST2022,Mia Moore,North,Electronics,Camera,3,862.04,2586.12,894.12
+ORD00340,2023-10-30,CUST1894,Ava Thomas,West,Electronics,Smartphone,1,774.39,774.39,208.15
+ORD00445,2023-10-31,CUST5327,Joseph Johnson,North,Clothing,T-Shirt,4,130.05,520.2,115.51
+ORD00230,2023-11-01,CUST5735,James Thomas,East,Books,Cookbook,2,32.42,64.84,21.84
+ORD00321,2023-11-01,CUST1528,Joseph Rodriguez,East,Electronics,Headphones,2,1304.67,2609.34,452.66
+ORD00719,2023-11-03,CUST7391,Sophia Lopez,West,Electronics,Camera,1,685.08,685.08,128.72
+ORD00200,2023-11-04,CUST3580,Olivia Lopez,South,Electronics,Smartphone,3,1198.5,3595.5,709.56
+ORD00823,2023-11-04,CUST8092,Harper Hernandez,South,Books,Biography,1,20.05,20.05,5.07
+ORD00732,2023-11-05,CUST6699,Charlotte Smith,South,Clothing,T-Shirt,4,148.19,592.76,204.71
+ORD00661,2023-11-06,CUST4541,Thomas Martinez,South,Electronics,Tablet,1,1188.17,1188.17,363.05
+ORD00082,2023-11-06,CUST1231,Harper Jones,East,Electronics,Laptop,2,852.37,1704.74,493.49
+ORD00599,2023-11-06,CUST1107,Isabella Davis,South,Home & Kitchen,Blender,1,314.32,314.32,106.45
+ORD00365,2023-11-08,CUST1660,James Hernandez,South,Electronics,Camera,5,409.92,2049.6,453.27
+ORD00499,2023-11-09,CUST8978,Harper Brown,South,Sports,Yoga Mat,6,676.6,4059.6,1306.15
+ORD00419,2023-11-09,CUST5511,Charlotte Gonzalez,East,Books,Cookbook,3,18.73,56.19,11.82
+ORD00087,2023-11-09,CUST1986,Evelyn Brown,South,Clothing,Jacket,3,104.16,312.48,56.69
+ORD00385,2023-11-11,CUST5825,William Garcia,North,Sports,Football,3,683.59,2050.77,623.77
+ORD00427,2023-11-11,CUST7889,David Lopez,East,Sports,Tennis Racket,2,381.73,763.46,132.5
+ORD00041,2023-11-12,CUST6974,Emma Lopez,South,Clothing,Hoodie,1,28.88,28.88,8.84
+ORD00721,2023-11-12,CUST9186,Harper Anderson,North,Electronics,Tablet,5,131.28,656.4,201.88
+ORD00224,2023-11-12,CUST1436,Evelyn Thomas,East,Sports,Running Shoes,1,197.48,197.48,31.65
+ORD00660,2023-11-12,CUST6152,Emma Rodriguez,West,Electronics,Headphones,2,1321.72,2643.44,592.97
+ORD00680,2023-11-12,CUST7648,Michael Martin,North,Sports,Football,4,275.38,1101.52,307.32
+ORD00836,2023-11-12,CUST1345,Evelyn Johnson,North,Clothing,Jacket,2,89.62,179.24,37.97
+ORD00156,2023-11-14,CUST6562,Ava Hernandez,South,Electronics,Smart Watch,1,968.18,968.18,247.97
+ORD00623,2023-11-16,CUST6395,Joseph Moore,South,Clothing,Hoodie,1,33.71,33.71,8.71
+ORD00833,2023-11-17,CUST6395,Daniel Gonzalez,South,Books,Business Book,1,15.77,15.77,2.92
+ORD00047,2023-11-18,CUST8149,Evelyn Taylor,North,Books,Self-Help Book,1,17.6,17.6,2.8
+ORD00030,2023-11-18,CUST1936,Emma Jackson,West,Sports,Running Shoes,1,142.8,142.8,48.86
+ORD00658,2023-11-20,CUST9779,John Miller,East,Home & Kitchen,Blender,1,388.6,388.6,80.09
+ORD00557,2023-11-21,CUST5773,Robert Martin,West,Home & Kitchen,Vacuum Cleaner,1,317.87,317.87,107.36
+ORD00764,2023-11-21,CUST3072,Joseph Rodriguez,East,Clothing,Jeans,3,90.94,272.82,42.82
+ORD00765,2023-11-21,CUST6633,William Lopez,West,Sports,Dumbbells,1,436.24,436.24,76.04
+ORD00835,2023-11-21,CUST9941,Charlotte Thomas,South,Home & Kitchen,Coffee Maker,2,161.12,322.24,94.46
+ORD00211,2023-11-23,CUST6658,Richard Jones,East,Sports,Running Shoes,2,102.82,205.64,40.79
+ORD00222,2023-11-23,CUST3662,Richard Martin,East,Sports,Tennis Racket,2,415.71,831.42,209.47
+ORD00297,2023-11-23,CUST5775,Amelia Jackson,South,Home & Kitchen,Vacuum Cleaner,3,130.11,390.33,119.9
+ORD00353,2023-11-24,CUST5444,Michael Jackson,East,Electronics,Smart Watch,3,1026.32,3078.96,494.28
+ORD00814,2023-11-25,CUST2006,John Jackson,North,Clothing,Jacket,5,62.1,310.5,92.66
+ORD00260,2023-11-25,CUST4881,Isabella Jones,South,Books,Cookbook,1,21.01,21.01,5.49
+ORD00465,2023-11-26,CUST9259,Richard Wilson,South,Home & Kitchen,Vacuum Cleaner,6,386.35,2318.1,797.65
+ORD00784,2023-11-27,CUST6180,Isabella Rodriguez,East,Electronics,Smart Watch,1,891.07,891.07,280.39
+ORD00093,2023-11-27,CUST5102,John Williams,South,Sports,Running Shoes,3,761.61,2284.83,799.5
+ORD00329,2023-11-27,CUST5646,David Moore,South,Sports,Football,2,634.88,1269.76,417.54
+ORD00865,2023-11-29,CUST3118,James Johnson,East,Home & Kitchen,Blender,2,303.92,607.84,157.69
+ORD00405,2023-11-30,CUST5525,Thomas Anderson,North,Sports,Running Shoes,1,427.6,427.6,100.02
+ORD00286,2023-12-01,CUST1485,Robert Anderson,West,Clothing,Jacket,1,89.66,89.66,20.18
+ORD00992,2023-12-03,CUST8397,Isabella Williams,South,Electronics,Camera,3,851.71,2555.13,399.65
+ORD00715,2023-12-04,CUST7411,Daniel Smith,West,Books,Biography,1,26.16,26.16,7.73
+ORD00243,2023-12-04,CUST5947,Daniel Jackson,North,Home & Kitchen,Mixer,5,159.83,799.15,157.64
+ORD00049,2023-12-05,CUST6143,Sophia Martinez,East,Books,Cookbook,2,26.1,52.2,10.92
+ORD00991,2023-12-05,CUST7404,Richard Miller,West,Electronics,Smart Watch,3,610.33,1830.99,448.51
+ORD00486,2023-12-06,CUST1620,Michael Williams,North,Clothing,Jacket,5,90.34,451.7,119.7
+ORD00370,2023-12-06,CUST3007,Emma Anderson,North,Clothing,Dress,1,73.48,73.48,21.67
+ORD00711,2023-12-07,CUST1984,Robert Rodriguez,South,Books,Fiction Novel,3,29.67,89.01,29.88
+ORD00840,2023-12-07,CUST7920,Sophia Garcia,East,Sports,Yoga Mat,2,294.45,588.9,159.25
+ORD00221,2023-12-08,CUST8761,Thomas Anderson,South,Sports,Running Shoes,3,129.03,387.09,130.17
+ORD00727,2023-12-10,CUST2035,Sophia Rodriguez,South,Books,Business Book,1,37.85,37.85,9.87
+ORD00053,2023-12-10,CUST2530,Ava Martinez,South,Clothing,Jeans,5,18.3,91.5,18.21
+ORD00920,2023-12-12,CUST7181,Amelia Martin,South,Clothing,Dress,1,100.92,100.92,30.51
+ORD00527,2023-12-13,CUST1852,Olivia Gonzalez,North,Electronics,Smartphone,2,733.92,1467.84,396.39
+ORD00121,2023-12-13,CUST2886,Joseph Williams,South,Clothing,Hoodie,4,112.77,451.08,156.07
+ORD00871,2023-12-16,CUST8594,Ava Jones,West,Sports,Bicycle,1,524.84,524.84,87.54
+ORD00169,2023-12-16,CUST8967,James Davis,South,Clothing,T-Shirt,1,54.93,54.93,16.9
+ORD00392,2023-12-17,CUST3787,Richard Garcia,North,Sports,Yoga Mat,2,283.6,567.2,196.85
+ORD00789,2023-12-17,CUST3821,Isabella Smith,North,Clothing,Jeans,2,130.67,261.34,46.64
+ORD00903,2023-12-19,CUST1129,Robert Taylor,South,Books,Biography,1,35.76,35.76,11.71
+ORD00434,2023-12-19,CUST6113,William Brown,West,Sports,Running Shoes,1,258.77,258.77,42.19
+ORD00493,2023-12-19,CUST4469,Charlotte Taylor,South,Clothing,Jeans,1,44.81,44.81,14.2
+ORD00400,2023-12-19,CUST9871,Charlotte Jackson,South,Sports,Yoga Mat,3,675.82,2027.46,635.98
+ORD00305,2023-12-20,CUST1402,Amelia Brown,East,Books,Fiction Novel,3,14.64,43.92,14.85
+ORD00985,2023-12-21,CUST7616,Richard Jackson,North,Books,Technical Manual,3,30.51,91.53,27.66
+ORD00620,2023-12-22,CUST6765,Mia Martinez,South,Sports,Tennis Racket,3,653.28,1959.84,539.27
+ORD00035,2023-12-24,CUST2127,Ava Lopez,East,Clothing,Sneakers,6,127.56,765.36,222.5
+ORD00773,2023-12-26,CUST6047,Joseph Moore,North,Clothing,Hoodie,1,134.85,134.85,40.23
+ORD00596,2023-12-27,CUST6163,Harper Hernandez,East,Books,Technical Manual,2,27.22,54.44,16.07
+ORD00193,2023-12-28,CUST8126,Robert Johnson,North,Books,Cookbook,5,30.52,152.6,45.78
+ORD00532,2023-12-28,CUST7474,Richard Jackson,South,Sports,Yoga Mat,8,594.8,4758.4,779.06
+ORD00229,2023-12-29,CUST5331,Evelyn Thomas,South,Clothing,Jacket,4,90.34,361.36,70.46
+ORD00278,2023-12-29,CUST5379,Richard Williams,East,Books,Biography,2,32.6,65.2,22.69
+ORD00008,2023-12-30,CUST4432,Robert Williams,South,Sports,Bicycle,4,210.95,843.8,204.58
+ORD00378,2023-12-30,CUST3846,Olivia Davis,East,Home & Kitchen,Air Fryer,1,35.58,35.58,10.32
+ORD00797,2023-12-30,CUST7219,Charlotte Miller,South,Books,Fiction Novel,5,40.46,202.3,43.06
+ORD00782,2024-01-01,CUST3675,Emma Rodriguez,East,Books,Technical Manual,2,46.48,92.96,20.56
+ORD00364,2024-01-02,CUST4401,Joseph Martinez,West,Home & Kitchen,Blender,2,58.91,117.82,36.7
+ORD00717,2024-01-03,CUST6463,Isabella Gonzalez,North,Electronics,Tablet,4,825.21,3300.84,1129.5
+ORD00111,2024-01-03,CUST7141,Charlotte Jones,South,Sports,Football,1,461.42,461.42,142.35
+ORD00982,2024-01-03,CUST2350,Isabella Taylor,North,Home & Kitchen,Coffee Maker,3,61.9,185.7,30.5
+ORD00116,2024-01-03,CUST5847,Isabella Smith,West,Home & Kitchen,Blender,4,237.22,948.88,272.48
+ORD00005,2024-01-03,CUST6635,Evelyn Rodriguez,North,Books,Self-Help Book,1,14.99,14.99,5.01
+ORD00969,2024-01-04,CUST1719,John Miller,South,Home & Kitchen,Coffee Maker,2,107.1,214.2,43.35
+ORD00687,2024-01-04,CUST7835,William Martinez,South,Clothing,T-Shirt,2,24.69,49.38,7.56
+ORD00289,2024-01-04,CUST5419,Sophia Jones,North,Clothing,Sneakers,1,75.59,75.59,19.73
+ORD00911,2024-01-05,CUST8443,Sophia Jones,West,Books,Fiction Novel,2,13.69,27.38,6.43
+ORD00414,2024-01-05,CUST4262,Robert Lopez,West,Sports,Football,2,515.62,1031.24,180.23
+ORD00780,2024-01-06,CUST8872,Daniel Wilson,East,Books,Technical Manual,2,42.73,85.46,19.2
+ORD00098,2024-01-06,CUST9167,Joseph Johnson,South,Home & Kitchen,Air Fryer,2,74.13,148.26,30.78
+ORD00017,2024-01-07,CUST6038,Ava Johnson,South,Sports,Yoga Mat,1,86.81,86.81,21.46
+ORD00820,2024-01-08,CUST8143,James Thomas,North,Sports,Dumbbells,1,244.14,244.14,38.94
+ORD00548,2024-01-09,CUST7563,Robert Anderson,South,Sports,Dumbbells,3,783.83,2351.49,675.35
+ORD00298,2024-01-09,CUST2865,Daniel Miller,South,Sports,Yoga Mat,1,763.34,763.34,184.98
+ORD00826,2024-01-09,CUST8577,William Davis,South,Home & Kitchen,Vacuum Cleaner,5,178.85,894.25,287.98
+ORD00120,2024-01-10,CUST9697,Thomas Rodriguez,South,Home & Kitchen,Vacuum Cleaner,2,387.77,775.54,162.11
+ORD00217,2024-01-10,CUST7606,Mia Johnson,West,Electronics,Smart Watch,1,864.63,864.63,192.38
+ORD00195,2024-01-11,CUST6933,Richard Jackson,North,Sports,Dumbbells,1,549.67,549.67,186.76
+ORD00691,2024-01-11,CUST1548,Emma Jackson,West,Home & Kitchen,Blender,1,242.6,242.6,83.05
+ORD00963,2024-01-13,CUST1132,Thomas Jackson,South,Electronics,Smartphone,1,785.31,785.31,248.97
+ORD00916,2024-01-14,CUST2945,Evelyn Wilson,North,Electronics,Tablet,2,879.06,1758.12,277.88
+ORD00265,2024-01-15,CUST2514,Harper Miller,North,Home & Kitchen,Vacuum Cleaner,4,277.63,1110.52,300.49
+ORD00762,2024-01-16,CUST5720,Emma Jones,East,Home & Kitchen,Vacuum Cleaner,1,383.58,383.58,105.0
+ORD00580,2024-01-16,CUST2466,Ava Garcia,West,Electronics,Camera,1,947.04,947.04,318.37
+ORD00196,2024-01-16,CUST8273,Michael Jackson,South,Sports,Tennis Racket,1,330.47,330.47,92.5
+ORD00332,2024-01-16,CUST3711,Emma Gonzalez,East,Clothing,Sneakers,3,103.49,310.47,90.27
+ORD00972,2024-01-17,CUST3807,Thomas Martin,West,Electronics,Laptop,5,259.43,1297.15,434.33
+ORD00016,2024-01-18,CUST3646,Harper Taylor,North,Sports,Tennis Racket,1,401.11,401.11,69.14
+ORD00977,2024-01-18,CUST9609,Amelia Thomas,West,Home & Kitchen,Air Fryer,2,175.35,350.7,117.22
+ORD00438,2024-01-20,CUST5190,Harper Martin,North,Sports,Yoga Mat,4,536.34,2145.36,602.23
+ORD00930,2024-01-20,CUST2981,Emma Miller,South,Sports,Running Shoes,1,204.46,204.46,51.47
+ORD00979,2024-01-22,CUST3575,Mia Rodriguez,North,Clothing,T-Shirt,2,54.83,109.66,27.83
+ORD00536,2024-01-22,CUST8923,Ava Hernandez,West,Books,Self-Help Book,5,44.48,222.4,54.8
+ORD00390,2024-01-23,CUST6754,Harper Gonzalez,North,Books,Self-Help Book,4,36.04,144.16,41.44
+ORD00648,2024-01-24,CUST2108,Charlotte Moore,North,Home & Kitchen,Vacuum Cleaner,3,75.45,226.35,65.4
+ORD00546,2024-01-24,CUST2650,David Lopez,East,Clothing,Dress,1,50.48,50.48,10.29
+ORD00288,2024-01-25,CUST3527,Richard Hernandez,East,Electronics,Laptop,2,57.53,115.06,24.35
+ORD00473,2024-01-26,CUST7349,Charlotte Hernandez,North,Electronics,Camera,1,414.44,414.44,113.6
+ORD00807,2024-01-27,CUST6356,William Martinez,North,Electronics,Camera,5,1139.83,5699.15,1729.77
+ORD00927,2024-01-27,CUST5213,Michael Brown,North,Sports,Dumbbells,1,242.57,242.57,45.25
+ORD00352,2024-01-28,CUST3458,Olivia Johnson,West,Clothing,Jacket,4,48.52,194.08,64.66
+ORD00291,2024-01-30,CUST1202,Isabella Wilson,West,Electronics,Camera,1,1356.65,1356.65,449.11
+ORD00190,2024-01-31,CUST6554,Olivia Thomas,West,Home & Kitchen,Air Fryer,1,125.02,125.02,20.82
+ORD00621,2024-02-01,CUST1482,Harper Rodriguez,South,Clothing,Jacket,1,136.12,136.12,38.3
+ORD00587,2024-02-01,CUST4110,Thomas Thomas,South,Sports,Tennis Racket,1,271.63,271.63,75.56
+ORD00398,2024-02-01,CUST4029,Mia Gonzalez,East,Clothing,Sneakers,2,21.02,42.04,10.0
+ORD00424,2024-02-02,CUST1578,Daniel Jackson,South,Home & Kitchen,Mixer,2,292.51,585.02,168.05
+ORD00126,2024-02-02,CUST8432,Mia Moore,West,Sports,Bicycle,2,586.75,1173.5,383.83
+ORD00063,2024-02-03,CUST6507,Richard Garcia,West,Clothing,Dress,4,87.11,348.44,115.47
+ORD00062,2024-02-04,CUST7865,Harper Moore,South,Books,Business Book,1,20.92,20.92,5.17
+ORD00561,2024-02-04,CUST6068,Ava Davis,East,Books,Technical Manual,3,15.06,45.18,11.54
+ORD00682,2024-02-04,CUST8326,James Miller,East,Home & Kitchen,Air Fryer,1,322.88,322.88,92.32
+ORD00813,2024-02-05,CUST5315,Amelia Jackson,West,Sports,Bicycle,1,295.16,295.16,101.99
+ORD00167,2024-02-06,CUST3112,Evelyn Williams,East,Sports,Football,1,521.92,521.92,112.58
+ORD00362,2024-02-07,CUST6345,David Anderson,East,Clothing,T-Shirt,2,142.38,284.76,50.47
+ORD00462,2024-02-07,CUST4532,Joseph Miller,East,Electronics,Headphones,2,117.43,234.86,64.97
+ORD00922,2024-02-09,CUST6554,Harper Johnson,West,Home & Kitchen,Mixer,2,58.2,116.4,21.32
+ORD00295,2024-02-10,CUST6443,Evelyn Gonzalez,East,Books,Cookbook,1,27.22,27.22,8.57
+ORD00070,2024-02-11,CUST4249,Michael Jackson,South,Electronics,Camera,7,1170.1,8190.7,2621.5
+ORD00343,2024-02-12,CUST9300,Isabella Taylor,West,Books,Technical Manual,1,26.09,26.09,7.26
+ORD00526,2024-02-12,CUST3262,Sophia Davis,West,Clothing,T-Shirt,2,43.95,87.9,20.23
+ORD00998,2024-02-13,CUST5044,Thomas Hernandez,West,Books,Biography,1,33.05,33.05,9.83
+ORD00139,2024-02-13,CUST7815,Sophia Hernandez,West,Home & Kitchen,Mixer,1,120.58,120.58,41.08
+ORD00146,2024-02-15,CUST2140,William Smith,North,Sports,Dumbbells,1,313.43,313.43,75.45
+ORD00301,2024-02-15,CUST9755,Thomas Wilson,North,Home & Kitchen,Mixer,1,360.81,360.81,92.87
+ORD00529,2024-02-15,CUST9536,Isabella Martin,North,Clothing,Hoodie,1,81.74,81.74,12.44
+ORD00448,2024-02-15,CUST7557,Joseph Rodriguez,West,Books,Biography,3,35.95,107.85,33.37
+ORD00769,2024-02-16,CUST4610,Joseph Lopez,North,Home & Kitchen,Blender,1,253.06,253.06,47.84
+ORD00092,2024-02-17,CUST5460,Thomas Moore,West,Books,Fiction Novel,3,33.92,101.76,33.37
+ORD00432,2024-02-18,CUST8029,Amelia Gonzalez,North,Electronics,Smart Watch,3,339.15,1017.45,228.54
+ORD00805,2024-02-19,CUST8938,Thomas Rodriguez,South,Books,Fiction Novel,2,14.89,29.78,7.38
+ORD00686,2024-02-20,CUST7251,Charlotte Moore,South,Clothing,Sneakers,2,33.77,67.54,17.63
+ORD00514,2024-02-20,CUST1305,Isabella Williams,South,Books,Self-Help Book,4,49.71,198.84,64.32
+ORD00042,2024-02-21,CUST3532,Ava Garcia,South,Books,Fiction Novel,2,17.17,34.34,11.5
+ORD00290,2024-02-22,CUST2692,John Williams,East,Sports,Yoga Mat,2,485.6,971.2,298.05
+ORD00523,2024-02-23,CUST6935,Sophia Jones,West,Sports,Tennis Racket,6,223.82,1342.92,345.43
+ORD00776,2024-02-24,CUST5478,Charlotte Garcia,West,Sports,Dumbbells,1,175.42,175.42,55.51
+ORD00995,2024-02-25,CUST7407,Olivia Brown,South,Sports,Football,1,393.04,393.04,64.36
+ORD00227,2024-02-25,CUST9221,Evelyn Thomas,North,Clothing,Dress,6,42.99,257.94,55.46
+ORD00105,2024-02-25,CUST1715,David Thomas,West,Books,Technical Manual,5,41.7,208.5,58.46
+ORD00043,2024-02-26,CUST5065,Robert Garcia,North,Books,Fiction Novel,1,44.34,44.34,8.62
+ORD00700,2024-02-27,CUST7277,Ava Anderson,South,Clothing,Dress,2,114.14,228.28,50.0
+ORD00406,2024-02-29,CUST3451,William Jackson,North,Electronics,Smart Watch,4,1180.34,4721.36,1450.16
+ORD00774,2024-03-01,CUST8249,Isabella Garcia,West,Books,Business Book,1,43.42,43.42,11.71
+ORD00884,2024-03-01,CUST9121,Daniel Martin,East,Electronics,Headphones,1,629.54,629.54,159.07
+ORD00914,2024-03-02,CUST3668,William Taylor,South,Books,Technical Manual,2,28.31,56.62,19.45
+ORD00862,2024-03-02,CUST2258,Ava Thomas,North,Home & Kitchen,Blender,2,131.61,263.22,91.14
+ORD00401,2024-03-04,CUST9773,Amelia Jackson,South,Books,Cookbook,1,13.16,13.16,4.35
+ORD00061,2024-03-06,CUST7381,Daniel Smith,West,Books,Fiction Novel,1,47.71,47.71,10.01
+ORD00013,2024-03-08,CUST2040,Richard Gonzalez,West,Sports,Tennis Racket,4,777.44,3109.76,1001.83
+ORD00142,2024-03-09,CUST1842,Isabella Martin,East,Home & Kitchen,Blender,1,241.72,241.72,46.54
+ORD00024,2024-03-09,CUST7735,Joseph Johnson,North,Electronics,Headphones,1,1105.91,1105.91,342.96
+ORD00019,2024-03-09,CUST4470,Harper Miller,East,Books,Technical Manual,2,36.0,72.0,17.11
+ORD00870,2024-03-09,CUST2478,Charlotte Lopez,South,Books,Technical Manual,5,27.04,135.2,21.37
+ORD00191,2024-03-10,CUST2293,Charlotte Martin,South,Sports,Tennis Racket,1,270.54,270.54,44.91
+ORD00690,2024-03-10,CUST1121,Daniel Thomas,South,Sports,Tennis Racket,1,340.45,340.45,88.26
+ORD00689,2024-03-11,CUST3945,Joseph Taylor,West,Sports,Football,3,320.08,960.24,187.39
+ORD00331,2024-03-14,CUST4314,William Martinez,South,Home & Kitchen,Blender,1,270.47,270.47,54.12
+ORD00938,2024-03-18,CUST4454,Evelyn Taylor,East,Home & Kitchen,Mixer,5,123.01,615.05,184.85
+ORD00704,2024-03-18,CUST5466,David Rodriguez,East,Electronics,Tablet,1,998.8,998.8,227.96
+ORD00464,2024-03-19,CUST8912,Thomas Garcia,South,Clothing,T-Shirt,2,67.3,134.6,36.36
+ORD00745,2024-03-20,CUST4643,Daniel Jones,North,Books,Fiction Novel,1,11.6,11.6,2.83
+ORD00604,2024-03-20,CUST7824,Sophia Davis,North,Books,Fiction Novel,1,22.19,22.19,3.51
+ORD00683,2024-03-21,CUST6640,Michael Jackson,North,Sports,Running Shoes,1,335.27,335.27,58.84
+ORD00829,2024-03-22,CUST7914,Emma Miller,South,Home & Kitchen,Coffee Maker,3,35.93,107.79,33.19
+ORD00881,2024-03-22,CUST9824,James Williams,East,Books,Business Book,1,28.96,28.96,4.47
+ORD00048,2024-03-22,CUST1027,Thomas Moore,South,Home & Kitchen,Vacuum Cleaner,2,51.24,102.48,28.99
+ORD00176,2024-03-23,CUST2502,Ava Anderson,East,Electronics,Headphones,1,127.22,127.22,31.86
+ORD00450,2024-03-24,CUST3969,Evelyn Gonzalez,East,Sports,Yoga Mat,1,692.81,692.81,225.85
+ORD00572,2024-03-24,CUST1134,Ava Williams,South,Electronics,Headphones,3,364.92,1094.76,256.23
+ORD00307,2024-03-24,CUST8412,David Williams,East,Electronics,Camera,2,216.87,433.74,138.73
+ORD00728,2024-03-25,CUST4991,Daniel Johnson,South,Electronics,Camera,3,938.04,2814.12,859.8
+ORD00510,2024-03-26,CUST3713,Ava Williams,East,Clothing,Jeans,3,40.23,120.69,26.85
+ORD00667,2024-03-27,CUST2927,Robert Jones,South,Home & Kitchen,Blender,1,30.72,30.72,8.44
+ORD00052,2024-03-28,CUST4501,Thomas Thomas,South,Electronics,Tablet,3,797.41,2392.23,661.66
+ORD00565,2024-03-28,CUST6044,Mia Wilson,East,Clothing,Jacket,1,16.43,16.43,4.18
+ORD00768,2024-03-28,CUST6549,Sophia Thomas,North,Clothing,Hoodie,4,89.38,357.52,75.66
+ORD00474,2024-03-29,CUST4695,Mia Jackson,South,Clothing,Jacket,4,75.59,302.36,104.83
+ORD00810,2024-03-29,CUST8531,Emma Johnson,South,Sports,Bicycle,1,691.08,691.08,145.55
+ORD00057,2024-03-29,CUST9270,Charlotte Moore,West,Clothing,Hoodie,1,131.3,131.3,31.51
+ORD00800,2024-03-30,CUST4700,Harper Wilson,East,Books,Business Book,5,44.27,221.35,72.81
+ORD00128,2024-03-31,CUST4868,Mia Brown,East,Sports,Bicycle,4,299.77,1199.08,275.34
+ORD00372,2024-04-01,CUST3435,Emma Martin,South,Home & Kitchen,Vacuum Cleaner,1,179.5,179.5,46.69
+ORD00642,2024-04-01,CUST5731,Olivia Brown,South,Clothing,T-Shirt,1,99.05,99.05,19.87
+ORD00481,2024-04-01,CUST4937,Evelyn Martin,South,Electronics,Camera,2,1334.21,2668.42,603.8
+ORD00606,2024-04-01,CUST9269,Michael Davis,West,Home & Kitchen,Vacuum Cleaner,2,80.5,161.0,34.97
+ORD00714,2024-04-01,CUST1307,Amelia Jones,North,Electronics,Camera,2,616.2,1232.4,222.23
+ORD00555,2024-04-02,CUST2284,Richard Martin,East,Books,Technical Manual,4,48.26,193.04,62.48
+ORD00908,2024-04-04,CUST5881,Daniel Smith,West,Home & Kitchen,Coffee Maker,1,327.02,327.02,113.74
+ORD00951,2024-04-04,CUST6181,John Gonzalez,South,Home & Kitchen,Blender,2,355.04,710.08,221.21
+ORD00585,2024-04-05,CUST5844,Robert Moore,East,Books,Fiction Novel,2,41.04,82.08,20.62
+ORD00163,2024-04-06,CUST2695,David Williams,South,Electronics,Smartphone,2,1076.05,2152.1,749.36
+ORD00316,2024-04-06,CUST1878,Mia Smith,West,Clothing,Jeans,3,125.05,375.15,128.59
+ORD00199,2024-04-07,CUST3828,Joseph Williams,East,Home & Kitchen,Mixer,4,49.35,197.4,51.01
+ORD00939,2024-04-08,CUST5473,Ava Hernandez,East,Clothing,Sneakers,1,144.46,144.46,31.16
+ORD00598,2024-04-08,CUST8331,Richard Smith,North,Home & Kitchen,Air Fryer,1,31.11,31.11,5.51
+ORD00466,2024-04-08,CUST3185,William Wilson,East,Sports,Tennis Racket,1,575.26,575.26,193.92
+ORD00736,2024-04-09,CUST1709,Sophia Johnson,South,Clothing,T-Shirt,4,80.48,321.92,55.76
+ORD00949,2024-04-09,CUST1032,Charlotte Johnson,East,Books,Biography,4,20.96,83.84,23.98
+ORD00966,2024-04-10,CUST1691,Amelia Davis,North,Clothing,Hoodie,1,46.09,46.09,12.66
+ORD00534,2024-04-10,CUST7618,Daniel Smith,East,Clothing,Sneakers,2,83.34,166.68,43.62
+ORD00740,2024-04-10,CUST3917,Richard Lopez,South,Books,Technical Manual,1,17.77,17.77,3.94
+ORD00749,2024-04-10,CUST8598,William Gonzalez,South,Home & Kitchen,Mixer,5,199.11,995.55,275.45
+ORD00313,2024-04-13,CUST3826,Isabella Martin,North,Clothing,Jacket,1,30.91,30.91,6.52
+ORD00215,2024-04-13,CUST4944,James Jackson,East,Electronics,Laptop,3,457.97,1373.91,370.27
+ORD00643,2024-04-14,CUST9153,Amelia Moore,North,Sports,Football,1,205.55,205.55,55.04
+ORD00240,2024-04-14,CUST5215,Olivia Smith,East,Home & Kitchen,Air Fryer,1,277.9,277.9,52.42
+ORD00073,2024-04-15,CUST3506,Charlotte Garcia,East,Sports,Running Shoes,1,624.22,624.22,151.67
+ORD00657,2024-04-16,CUST9797,David Anderson,West,Electronics,Smart Watch,1,484.05,484.05,142.79
+ORD00044,2024-04-16,CUST6728,Isabella Davis,South,Electronics,Camera,5,330.04,1650.2,355.87
+ORD00675,2024-04-17,CUST3798,Isabella Lopez,South,Sports,Yoga Mat,2,336.44,672.88,197.06
+ORD00309,2024-04-18,CUST4798,Richard Garcia,South,Books,Biography,3,11.17,33.51,9.14
+ORD00742,2024-04-21,CUST8513,Charlotte Garcia,East,Clothing,Jacket,1,96.49,96.49,29.71
+ORD00950,2024-04-22,CUST9119,Mia Taylor,North,Clothing,T-Shirt,2,52.52,105.04,24.58
+ORD00798,2024-04-22,CUST2807,Thomas Jones,West,Home & Kitchen,Mixer,2,133.1,266.2,78.38
+ORD00808,2024-04-22,CUST4308,Isabella Thomas,West,Sports,Tennis Racket,5,443.1,2215.5,691.01
+ORD00825,2024-04-23,CUST5389,Harper Martin,West,Sports,Bicycle,2,508.87,1017.74,258.97
+ORD00872,2024-04-24,CUST8165,Michael Thomas,East,Clothing,Jeans,1,107.38,107.38,22.56
+ORD00855,2024-04-24,CUST3161,Michael Hernandez,West,Clothing,Jacket,1,30.77,30.77,4.89
+ORD00987,2024-04-24,CUST8559,David Williams,East,Clothing,Sneakers,3,118.97,356.91,103.36
+ORD00502,2024-04-28,CUST3435,Mia Gonzalez,South,Sports,Bicycle,2,688.59,1377.18,243.45
+ORD00397,2024-04-29,CUST2892,Isabella Gonzalez,West,Books,Technical Manual,4,20.6,82.4,22.94
+ORD00054,2024-05-01,CUST2193,Joseph Wilson,South,Books,Biography,4,25.99,103.96,18.66
+ORD00607,2024-05-02,CUST1807,Harper Gonzalez,East,Electronics,Headphones,1,777.64,777.64,237.0
+ORD00644,2024-05-02,CUST8434,Charlotte Anderson,North,Sports,Running Shoes,1,25.13,25.13,8.2
+ORD00801,2024-05-02,CUST7020,Olivia Smith,West,Electronics,Headphones,3,685.18,2055.54,579.07
+ORD00236,2024-05-03,CUST4267,Isabella Hernandez,East,Electronics,Laptop,3,995.83,2987.49,586.87
+ORD00225,2024-05-06,CUST3793,Thomas Martin,West,Clothing,Hoodie,1,47.7,47.7,12.62
+ORD00520,2024-05-08,CUST7246,Mia Jackson,North,Books,Business Book,1,20.18,20.18,6.12
+ORD00393,2024-05-09,CUST1507,Charlotte Garcia,West,Clothing,T-Shirt,1,28.67,28.67,5.48
+ORD00081,2024-05-10,CUST5530,Daniel Taylor,East,Electronics,Smartphone,4,479.56,1918.24,426.19
+ORD00860,2024-05-11,CUST8499,Amelia Brown,South,Electronics,Tablet,1,185.69,185.69,60.1
+ORD00412,2024-05-11,CUST9462,Mia Johnson,South,Electronics,Tablet,6,1078.88,6473.28,1493.24
+ORD00589,2024-05-12,CUST4139,Sophia Johnson,West,Books,Self-Help Book,1,34.96,34.96,9.37
+ORD00384,2024-05-13,CUST6198,Olivia Moore,East,Clothing,Hoodie,4,94.51,378.04,69.96
+ORD00893,2024-05-13,CUST5224,David Lopez,North,Sports,Tennis Racket,4,719.13,2876.52,922.45
+ORD00688,2024-05-13,CUST8155,William Williams,South,Books,Biography,1,45.74,45.74,13.22
+ORD00879,2024-05-13,CUST5961,Evelyn Martin,East,Books,Cookbook,1,13.51,13.51,2.39
+ORD00819,2024-05-15,CUST2639,James Hernandez,West,Sports,Bicycle,1,284.84,284.84,77.75
+ORD00436,2024-05-16,CUST6885,James Garcia,West,Electronics,Smartphone,3,375.27,1125.81,390.63
+ORD00223,2024-05-16,CUST5911,Amelia Smith,East,Home & Kitchen,Mixer,1,66.1,66.1,15.42
+ORD00326,2024-05-16,CUST3329,Daniel Rodriguez,West,Books,Biography,3,13.02,39.06,12.07
+ORD00359,2024-05-18,CUST1981,William Rodriguez,North,Electronics,Smartphone,5,1351.07,6755.35,1715.53
+ORD00201,2024-05-20,CUST1430,Mia Moore,East,Books,Self-Help Book,2,15.19,30.38,9.93
+ORD00319,2024-05-22,CUST9369,Sophia Jackson,North,Home & Kitchen,Air Fryer,1,333.73,333.73,74.55
+ORD00758,2024-05-23,CUST3465,James Taylor,North,Home & Kitchen,Vacuum Cleaner,2,388.59,777.18,200.74
+ORD00350,2024-05-23,CUST8457,Thomas Lopez,North,Books,Self-Help Book,2,16.68,33.36,6.05
+ORD00387,2024-05-23,CUST3304,David Williams,South,Home & Kitchen,Toaster,1,87.96,87.96,28.77
+ORD00371,2024-05-23,CUST1483,Richard Wilson,South,Home & Kitchen,Coffee Maker,1,365.61,365.61,74.95
+ORD00457,2024-05-24,CUST1291,Sophia Gonzalez,West,Electronics,Smart Watch,1,846.19,846.19,266.7
+ORD00981,2024-05-24,CUST6194,Robert Gonzalez,North,Clothing,Sneakers,1,46.56,46.56,12.99
+ORD00573,2024-05-25,CUST7084,Joseph Johnson,East,Electronics,Smartphone,1,131.26,131.26,40.05
+ORD00214,2024-05-25,CUST9433,Joseph Thomas,East,Books,Fiction Novel,1,13.6,13.6,3.11
+ORD00503,2024-05-28,CUST9362,Michael Gonzalez,East,Sports,Yoga Mat,1,536.89,536.89,171.59
+ORD00489,2024-05-29,CUST2738,Isabella Martinez,North,Home & Kitchen,Vacuum Cleaner,6,168.03,1008.18,317.0
+ORD00875,2024-05-30,CUST1266,Sophia Anderson,South,Clothing,Sneakers,1,21.11,21.11,4.92
+ORD00535,2024-05-30,CUST5821,David Brown,East,Sports,Running Shoes,3,215.11,645.33,153.95
+ORD00892,2024-05-30,CUST1523,Michael Hernandez,West,Electronics,Smart Watch,4,378.7,1514.8,397.48
+ORD00931,2024-05-31,CUST7308,Sophia Rodriguez,North,Home & Kitchen,Vacuum Cleaner,1,232.42,232.42,37.91
+ORD00746,2024-05-31,CUST1550,Charlotte Taylor,West,Books,Technical Manual,4,42.85,171.4,41.22
+ORD00038,2024-06-01,CUST9004,Robert Johnson,North,Books,Cookbook,1,11.76,11.76,2.55
+ORD00275,2024-06-01,CUST8471,Mia Johnson,West,Books,Fiction Novel,2,10.26,20.52,5.34
+ORD00317,2024-06-01,CUST9109,Charlotte Thomas,West,Books,Biography,2,16.69,33.38,8.78
+ORD00170,2024-06-03,CUST9843,Thomas Johnson,East,Sports,Dumbbells,2,485.85,971.7,175.73
+ORD00767,2024-06-03,CUST6427,Isabella Thomas,East,Sports,Bicycle,3,134.73,404.19,106.32
+ORD00483,2024-06-04,CUST8300,Amelia Johnson,East,Clothing,Jacket,2,84.38,168.76,57.32
+ORD00874,2024-06-06,CUST7961,Charlotte Brown,West,Sports,Tennis Racket,2,297.26,594.52,158.8
+ORD00640,2024-06-07,CUST3619,Richard Moore,West,Electronics,Smartphone,1,1372.77,1372.77,361.17
+ORD00149,2024-06-08,CUST2864,Mia Wilson,North,Home & Kitchen,Mixer,1,279.43,279.43,69.11
+ORD00513,2024-06-08,CUST1642,Daniel Jones,North,Clothing,Jacket,5,139.53,697.65,176.73
+ORD00269,2024-06-09,CUST9147,Joseph Brown,West,Home & Kitchen,Coffee Maker,1,164.01,164.01,38.18
+ORD00915,2024-06-09,CUST9669,Sophia Miller,West,Books,Fiction Novel,2,39.86,79.72,27.01
+ORD00366,2024-06-09,CUST1802,Isabella Rodriguez,South,Electronics,Headphones,1,1289.17,1289.17,336.72
+ORD00962,2024-06-09,CUST6861,Isabella Jackson,South,Clothing,Sneakers,2,56.67,113.34,24.77
+ORD00668,2024-06-10,CUST2677,James Moore,East,Sports,Tennis Racket,1,231.42,231.42,78.37
+ORD00894,2024-06-11,CUST2706,Emma Anderson,West,Electronics,Laptop,1,1183.4,1183.4,321.8
+ORD00509,2024-06-12,CUST7649,Mia Lopez,West,Books,Self-Help Book,5,10.26,51.3,16.74
+ORD00175,2024-06-12,CUST3042,Isabella Williams,South,Home & Kitchen,Vacuum Cleaner,2,364.49,728.98,130.83
+ORD00551,2024-06-13,CUST9748,David Thomas,East,Home & Kitchen,Air Fryer,2,346.94,693.88,110.7
+ORD00020,2024-06-13,CUST8397,Sophia Davis,South,Electronics,Tablet,1,80.5,80.5,20.99
+ORD00348,2024-06-13,CUST5247,Olivia Lopez,South,Home & Kitchen,Mixer,1,357.41,357.41,108.75
+ORD00304,2024-06-15,CUST4621,Joseph Lopez,West,Books,Technical Manual,2,33.54,67.08,16.78
+ORD00913,2024-06-15,CUST7468,Robert Jackson,West,Books,Biography,2,37.56,75.12,25.51
+ORD00249,2024-06-16,CUST8239,Sophia Miller,West,Electronics,Smart Watch,6,695.95,4175.7,672.82
+ORD00420,2024-06-17,CUST7506,Daniel Brown,North,Sports,Bicycle,3,773.86,2321.58,737.97
+ORD00413,2024-06-20,CUST1474,Olivia Miller,South,Electronics,Smartphone,6,97.95,587.7,94.1
+ORD00239,2024-06-20,CUST9092,William Taylor,West,Home & Kitchen,Coffee Maker,2,328.31,656.62,141.92
+ORD00164,2024-06-20,CUST9564,Evelyn Garcia,East,Home & Kitchen,Toaster,2,170.28,340.56,103.83
+ORD00663,2024-06-20,CUST6084,David Jones,North,Sports,Bicycle,2,794.32,1588.64,303.49
+ORD00262,2024-06-21,CUST6222,Charlotte Wilson,South,Home & Kitchen,Vacuum Cleaner,8,93.95,751.6,193.6
+ORD00787,2024-06-22,CUST9717,Harper Brown,West,Books,Fiction Novel,2,14.66,29.32,5.17
+ORD00544,2024-06-22,CUST7933,Amelia Moore,North,Sports,Tennis Racket,3,327.1,981.3,281.9
+ORD00770,2024-06-23,CUST4639,Robert Miller,North,Electronics,Smart Watch,4,1281.7,5126.8,1463.25
+ORD00341,2024-06-24,CUST1197,Mia Hernandez,South,Books,Self-Help Book,2,26.83,53.66,13.91
+ORD00699,2024-06-24,CUST1542,David Williams,South,Sports,Dumbbells,1,673.34,673.34,202.37
+ORD00592,2024-06-25,CUST1666,Michael Martinez,North,Clothing,Dress,2,28.11,56.22,16.59
+ORD00264,2024-06-26,CUST3196,Richard Davis,East,Clothing,Jacket,2,102.31,204.62,68.43
+ORD00756,2024-06-28,CUST9730,Isabella Anderson,East,Electronics,Smartphone,3,1343.26,4029.78,973.49
+ORD00593,2024-06-28,CUST7313,James Miller,South,Sports,Bicycle,1,759.05,759.05,198.63
+ORD00702,2024-06-29,CUST4828,Richard Gonzalez,West,Home & Kitchen,Coffee Maker,1,223.92,223.92,53.06
+ORD00937,2024-06-30,CUST2145,Isabella Williams,West,Electronics,Smartphone,1,1101.36,1101.36,385.22
+ORD00672,2024-06-30,CUST2286,Joseph Jackson,South,Electronics,Camera,4,729.0,2916.0,703.1
+ORD00407,2024-07-02,CUST6633,Charlotte Rodriguez,West,Books,Self-Help Book,1,34.36,34.36,5.41
+ORD00344,2024-07-04,CUST3501,Robert Williams,East,Electronics,Smart Watch,2,1385.34,2770.68,955.5
+ORD00614,2024-07-04,CUST4471,James Moore,East,Sports,Football,1,505.97,505.97,176.31
+ORD00817,2024-07-05,CUST6343,Emma Anderson,West,Sports,Running Shoes,2,723.1,1446.2,294.05
+ORD00519,2024-07-06,CUST1019,Charlotte Taylor,West,Home & Kitchen,Blender,7,286.62,2006.34,473.08
+ORD00254,2024-07-06,CUST3178,Mia Brown,South,Sports,Football,1,432.5,432.5,127.83
+ORD00605,2024-07-06,CUST3450,David Taylor,South,Clothing,T-Shirt,1,105.94,105.94,37.02
+ORD00809,2024-07-07,CUST9955,John Johnson,West,Electronics,Headphones,2,702.67,1405.34,450.52
+ORD00109,2024-07-08,CUST1588,Evelyn Williams,South,Home & Kitchen,Coffee Maker,1,305.04,305.04,72.23
+ORD00479,2024-07-10,CUST9798,Richard Williams,East,Clothing,Jeans,6,104.55,627.3,135.63
+ORD00188,2024-07-10,CUST8756,Robert Johnson,South,Home & Kitchen,Toaster,2,348.3,696.6,111.15
+ORD00584,2024-07-10,CUST6696,David Anderson,East,Sports,Running Shoes,1,145.07,145.07,37.17
+ORD00002,2024-07-12,CUST2424,Daniel Wilson,North,Electronics,Laptop,6,367.03,2202.18,552.9
+ORD00209,2024-07-12,CUST5745,Isabella Thomas,South,Books,Cookbook,1,28.14,28.14,8.1
+ORD00491,2024-07-12,CUST5832,William Martinez,East,Electronics,Smart Watch,2,1318.41,2636.82,470.08
+ORD00841,2024-07-14,CUST6353,Joseph Smith,North,Clothing,Hoodie,1,74.86,74.86,20.83
+ORD00560,2024-07-15,CUST1881,John Gonzalez,North,Electronics,Tablet,2,946.25,1892.5,315.79
+ORD00761,2024-07-15,CUST8295,Joseph Martinez,South,Home & Kitchen,Coffee Maker,1,320.98,320.98,62.71
+ORD00443,2024-07-15,CUST9132,James Thomas,East,Clothing,T-Shirt,1,16.72,16.72,2.81
+ORD00180,2024-07-15,CUST9647,Charlotte Brown,East,Clothing,Jacket,1,31.45,31.45,6.22
+ORD00577,2024-07-16,CUST9534,Sophia Rodriguez,West,Home & Kitchen,Coffee Maker,1,160.16,160.16,25.69
+ORD00367,2024-07-17,CUST5093,Sophia Anderson,North,Clothing,T-Shirt,6,16.61,99.66,31.5
+ORD00104,2024-07-19,CUST9903,Richard Anderson,East,Clothing,Hoodie,2,47.24,94.48,21.41
+ORD00339,2024-07-20,CUST5668,John Martinez,South,Sports,Running Shoes,2,417.43,834.86,250.1
+ORD00037,2024-07-20,CUST3546,Robert Martinez,South,Home & Kitchen,Coffee Maker,1,282.81,282.81,90.66
+ORD00079,2024-07-20,CUST9698,Mia Wilson,East,Home & Kitchen,Mixer,1,195.15,195.15,41.24
+ORD00539,2024-07-21,CUST3924,Amelia Hernandez,East,Clothing,Dress,2,51.33,102.66,34.85
+ORD00184,2024-07-21,CUST1333,Richard Thomas,North,Books,Cookbook,4,20.15,80.6,12.35
+ORD00933,2024-07-22,CUST3057,Isabella Jackson,West,Books,Fiction Novel,7,43.85,306.95,76.76
+ORD00029,2024-07-23,CUST8973,William Miller,East,Clothing,T-Shirt,2,93.19,186.38,48.17
+ORD00122,2024-07-24,CUST6992,Michael Gonzalez,North,Home & Kitchen,Air Fryer,4,71.35,285.4,63.85
+ORD00582,2024-07-25,CUST6690,Joseph Miller,North,Books,Cookbook,7,38.98,272.86,54.61
+ORD00594,2024-07-25,CUST7802,Sophia Jackson,East,Books,Technical Manual,1,36.61,36.61,11.96
+ORD00854,2024-07-26,CUST1673,Daniel Garcia,East,Clothing,Dress,4,81.53,326.12,71.04
+ORD00124,2024-07-28,CUST6374,Evelyn Davis,North,Books,Technical Manual,1,22.09,22.09,5.12
+ORD00011,2024-07-28,CUST9830,Robert Jackson,West,Sports,Football,1,302.36,302.36,105.66
+ORD00421,2024-07-28,CUST5631,Isabella Brown,West,Electronics,Tablet,3,1483.12,4449.36,1237.45
+ORD00472,2024-07-29,CUST4675,Harper Gonzalez,South,Sports,Bicycle,6,244.36,1466.16,414.77
+ORD00270,2024-07-30,CUST4625,William Smith,East,Sports,Running Shoes,1,471.73,471.73,110.16
+ORD00564,2024-07-31,CUST8126,Thomas Moore,East,Home & Kitchen,Vacuum Cleaner,1,227.38,227.38,70.7
+ORD00159,2024-08-01,CUST6295,David Jones,West,Electronics,Headphones,1,691.2,691.2,145.54
+ORD00524,2024-08-01,CUST6990,Evelyn Rodriguez,West,Clothing,Sneakers,4,89.53,358.12,93.65
+ORD00375,2024-08-02,CUST9231,David Gonzalez,East,Clothing,T-Shirt,1,58.05,58.05,11.25
+ORD00909,2024-08-02,CUST9737,Evelyn Davis,East,Home & Kitchen,Toaster,1,275.1,275.1,86.11
+ORD00822,2024-08-03,CUST9700,Amelia Wilson,South,Home & Kitchen,Blender,1,269.33,269.33,56.66
+ORD00010,2024-08-03,CUST6155,James Thomas,West,Books,Business Book,3,20.6,61.8,12.32
+ORD00379,2024-08-04,CUST3328,Daniel Miller,West,Sports,Tennis Racket,4,156.93,627.72,98.92
+ORD00386,2024-08-04,CUST1530,Olivia Martin,East,Sports,Dumbbells,4,518.92,2075.68,354.57
+ORD00812,2024-08-05,CUST9037,Harper Moore,West,Books,Self-Help Book,4,44.17,176.68,44.41
+ORD00924,2024-08-06,CUST9548,James Thomas,North,Electronics,Camera,3,1407.46,4222.38,785.15
+ORD00883,2024-08-06,CUST7418,Emma Hernandez,North,Electronics,Camera,1,1279.06,1279.06,302.32
+ORD00023,2024-08-07,CUST8744,Ava Thomas,West,Clothing,T-Shirt,1,28.09,28.09,6.64
+ORD00845,2024-08-07,CUST4677,John Smith,South,Electronics,Headphones,1,337.49,337.49,97.96
+ORD00395,2024-08-08,CUST9043,William Johnson,East,Electronics,Headphones,1,177.06,177.06,55.73
+ORD00910,2024-08-09,CUST3293,Richard Taylor,South,Electronics,Tablet,1,798.86,798.86,150.59
+ORD00821,2024-08-10,CUST7586,Ava Martin,North,Sports,Yoga Mat,4,481.65,1926.6,394.32
+ORD00543,2024-08-11,CUST5501,Amelia Garcia,East,Books,Business Book,1,40.01,40.01,7.03
+ORD00651,2024-08-11,CUST6797,William Martin,West,Sports,Bicycle,1,512.85,512.85,127.44
+ORD00781,2024-08-12,CUST1287,Robert Garcia,North,Clothing,Jacket,3,77.24,231.72,66.89
+ORD00754,2024-08-17,CUST4437,Ava Hernandez,East,Home & Kitchen,Air Fryer,1,280.09,280.09,57.54
+ORD00501,2024-08-18,CUST7637,Daniel Miller,North,Sports,Tennis Racket,3,443.91,1331.73,465.77
+ORD00978,2024-08-20,CUST1599,James Davis,South,Books,Business Book,1,25.84,25.84,5.46
+ORD00363,2024-08-21,CUST2785,William Brown,South,Books,Biography,2,22.56,45.12,7.86
+ORD00637,2024-08-22,CUST9952,William Gonzalez,West,Home & Kitchen,Vacuum Cleaner,2,34.34,68.68,16.53
+ORD00558,2024-08-24,CUST9535,Joseph Wilson,South,Clothing,T-Shirt,1,31.88,31.88,6.28
+ORD00997,2024-08-24,CUST4325,Thomas Anderson,East,Clothing,T-Shirt,5,148.8,744.0,177.92
+ORD00021,2024-08-25,CUST4608,John Williams,North,Clothing,T-Shirt,2,137.23,274.46,88.36
+ORD00678,2024-08-28,CUST8063,Charlotte Jackson,East,Sports,Bicycle,1,204.2,204.2,57.69
+ORD00261,2024-08-28,CUST3869,Charlotte Moore,West,Electronics,Tablet,2,1415.3,2830.6,804.65
+ORD00064,2024-08-29,CUST1444,Michael Wilson,South,Books,Business Book,1,12.01,12.01,2.71
+ORD00361,2024-08-29,CUST2020,Charlotte Jones,South,Home & Kitchen,Toaster,1,344.09,344.09,115.34
+ORD00074,2024-08-29,CUST5397,David Davis,North,Home & Kitchen,Vacuum Cleaner,4,116.45,465.8,113.16
+ORD00792,2024-08-30,CUST1971,Amelia Brown,East,Electronics,Laptop,2,487.39,974.78,148.22
+ORD00665,2024-08-31,CUST2426,David Anderson,North,Electronics,Smart Watch,1,1160.96,1160.96,347.26
+ORD00633,2024-08-31,CUST9784,Thomas Johnson,North,Books,Biography,2,43.08,86.16,13.65
+ORD00671,2024-09-02,CUST8304,Evelyn Lopez,East,Home & Kitchen,Coffee Maker,1,292.34,292.34,83.08
+ORD00258,2024-09-04,CUST1797,Ava Johnson,West,Books,Business Book,3,31.59,94.77,28.51
+ORD00102,2024-09-05,CUST9327,William Williams,East,Books,Cookbook,2,47.37,94.74,23.83
+ORD00708,2024-09-05,CUST2995,Sophia Williams,South,Books,Technical Manual,4,40.55,162.2,45.35
+ORD00518,2024-09-06,CUST1639,Harper Taylor,North,Electronics,Headphones,4,1006.12,4024.48,1329.68
+ORD00423,2024-09-06,CUST7620,David Jones,North,Books,Cookbook,1,20.38,20.38,4.76
+ORD00071,2024-09-06,CUST2983,Daniel Johnson,East,Sports,Football,3,535.99,1607.97,263.37
+ORD00866,2024-09-08,CUST7248,Michael Gonzalez,East,Clothing,Jeans,2,145.28,290.56,93.88
+ORD00458,2024-09-10,CUST5990,Thomas Moore,South,Books,Cookbook,2,24.53,49.06,7.89
+ORD00086,2024-09-12,CUST4697,Thomas Gonzalez,West,Books,Cookbook,1,44.41,44.41,15.45
+ORD00597,2024-09-15,CUST4943,Daniel Moore,South,Books,Self-Help Book,3,47.05,141.15,28.35
+ORD00442,2024-09-15,CUST4272,Robert Taylor,South,Home & Kitchen,Mixer,7,178.66,1250.62,227.71
+ORD00075,2024-09-16,CUST7209,David Smith,West,Home & Kitchen,Coffee Maker,3,207.83,623.49,137.77
+ORD00712,2024-09-16,CUST7432,Olivia Thomas,North,Clothing,Dress,2,118.78,237.56,46.01
+ORD00172,2024-09-17,CUST5668,Joseph Davis,South,Home & Kitchen,Vacuum Cleaner,1,363.99,363.99,68.72
+ORD00241,2024-09-17,CUST7643,Charlotte Taylor,East,Electronics,Headphones,5,1020.42,5102.1,953.87
+ORD00219,2024-09-17,CUST2946,William Brown,West,Home & Kitchen,Toaster,2,234.19,468.38,104.51
+ORD00036,2024-09-18,CUST9666,John Moore,East,Electronics,Smartphone,4,433.48,1733.92,568.63
+ORD00885,2024-09-18,CUST8993,Ava Johnson,North,Books,Self-Help Book,3,22.63,67.89,11.05
+ORD00454,2024-09-19,CUST1894,John Garcia,West,Books,Business Book,5,12.99,64.95,16.13
+ORD00751,2024-09-19,CUST9887,Daniel Miller,North,Sports,Tennis Racket,1,593.89,593.89,95.59
+ORD00547,2024-09-19,CUST6621,Mia Garcia,West,Books,Business Book,1,26.76,26.76,8.04
+ORD00569,2024-09-19,CUST5454,Isabella Moore,East,Books,Business Book,5,44.14,220.7,41.16
+ORD00636,2024-09-19,CUST1893,Thomas Jones,West,Books,Fiction Novel,2,38.91,77.82,13.43
+ORD00504,2024-09-20,CUST3717,Thomas Jones,West,Clothing,Jeans,4,91.46,365.84,96.28
+ORD00609,2024-09-22,CUST9589,Ava Davis,North,Home & Kitchen,Vacuum Cleaner,2,146.28,292.56,97.96
+ORD00213,2024-09-22,CUST7850,Ava Garcia,East,Sports,Bicycle,3,263.92,791.76,239.61
+ORD01000,2024-09-24,CUST8079,Joseph Gonzalez,South,Sports,Yoga Mat,2,326.97,653.94,221.78
+ORD00733,2024-09-25,CUST6929,Harper Taylor,South,Books,Technical Manual,3,36.37,109.11,22.4
+ORD00677,2024-09-27,CUST4992,Harper Garcia,West,Books,Fiction Novel,1,23.63,23.63,7.39
+ORD00961,2024-09-27,CUST8284,Olivia Davis,South,Electronics,Laptop,1,235.14,235.14,62.76
+ORD00904,2024-10-01,CUST8244,Mia Gonzalez,South,Home & Kitchen,Blender,2,38.86,77.72,16.86
+ORD00581,2024-10-02,CUST1983,Emma Lopez,South,Sports,Yoga Mat,2,118.15,236.3,46.44
+ORD00396,2024-10-02,CUST8869,James Brown,North,Clothing,Jeans,5,101.16,505.8,174.71
+ORD00404,2024-10-04,CUST3422,Evelyn Rodriguez,East,Electronics,Laptop,4,612.74,2450.96,562.42
+ORD00750,2024-10-04,CUST2158,Richard Hernandez,North,Home & Kitchen,Vacuum Cleaner,2,307.33,614.66,178.01
+ORD00650,2024-10-06,CUST9666,Michael Thomas,East,Books,Self-Help Book,2,43.91,87.82,17.73
+ORD00467,2024-10-09,CUST4560,James Miller,East,Home & Kitchen,Mixer,1,74.75,74.75,21.83
+ORD00906,2024-10-12,CUST3621,John Smith,East,Clothing,Jacket,4,113.08,452.32,157.13
+ORD00280,2024-10-14,CUST1154,Olivia Williams,West,Books,Technical Manual,3,41.38,124.14,32.67
+ORD00425,2024-10-15,CUST8794,Mia Taylor,East,Clothing,Hoodie,1,133.33,133.33,24.83
+ORD00302,2024-10-15,CUST2392,Sophia Davis,East,Clothing,Hoodie,2,97.71,195.42,51.33
+ORD00743,2024-10-15,CUST3784,Daniel Moore,South,Electronics,Headphones,3,1292.61,3877.83,961.09
+ORD00001,2024-10-16,CUST2824,John Rodriguez,South,Clothing,Jeans,1,114.42,114.42,32.65
+ORD00181,2024-10-16,CUST8489,Michael Brown,West,Sports,Running Shoes,1,32.82,32.82,8.31
+ORD00556,2024-10-17,CUST6527,Charlotte Martin,West,Electronics,Laptop,2,284.9,569.8,111.48
+ORD00654,2024-10-17,CUST4296,Isabella Rodriguez,North,Home & Kitchen,Toaster,3,215.01,645.03,138.54
+ORD00253,2024-10-18,CUST7887,Mia Gonzalez,West,Books,Biography,4,13.21,52.84,18.12
+ORD00701,2024-10-19,CUST5331,Sophia Johnson,South,Books,Biography,2,29.05,58.1,14.25
+ORD00203,2024-10-19,CUST2215,Joseph Anderson,East,Clothing,Dress,1,101.37,101.37,18.89
+ORD00713,2024-10-20,CUST2740,Joseph Rodriguez,North,Electronics,Laptop,2,152.1,304.2,89.89
+ORD00186,2024-10-20,CUST3868,Joseph Thomas,South,Clothing,T-Shirt,3,111.67,335.01,113.47
+ORD00839,2024-10-21,CUST7656,Emma Rodriguez,North,Books,Biography,2,39.48,78.96,26.48
+ORD00303,2024-10-22,CUST7547,David Wilson,North,Electronics,Laptop,2,425.17,850.34,214.4
+ORD00735,2024-10-22,CUST6966,Isabella Miller,West,Home & Kitchen,Toaster,1,256.31,256.31,84.07
+ORD00308,2024-10-25,CUST2791,Olivia Davis,South,Sports,Dumbbells,1,278.17,278.17,65.45
+ORD00886,2024-10-25,CUST7834,Amelia Brown,West,Sports,Bicycle,1,290.48,290.48,84.09
+ORD00072,2024-10-25,CUST6590,John Wilson,West,Electronics,Headphones,1,1443.14,1443.14,399.92
+ORD00507,2024-10-26,CUST6309,Sophia Taylor,East,Home & Kitchen,Air Fryer,5,229.13,1145.65,211.68
+ORD00178,2024-10-27,CUST6493,William Jones,North,Home & Kitchen,Vacuum Cleaner,1,286.03,286.03,50.84
+ORD00108,2024-10-27,CUST2315,David Moore,West,Home & Kitchen,Mixer,3,294.52,883.56,266.73
+ORD00296,2024-10-28,CUST3230,Isabella Hernandez,South,Books,Cookbook,2,17.11,34.22,7.86
+ORD00508,2024-10-31,CUST7201,Mia Jackson,North,Sports,Tennis Racket,4,313.54,1254.16,415.69
+ORD00216,2024-10-31,CUST8710,Isabella Moore,North,Electronics,Headphones,1,244.21,244.21,49.55
+ORD00127,2024-11-01,CUST2622,Amelia Martin,West,Home & Kitchen,Blender,4,283.86,1135.44,219.66
+ORD00189,2024-11-02,CUST6438,Robert Brown,East,Books,Biography,2,39.73,79.46,26.14
+ORD00325,2024-11-02,CUST3078,William Davis,South,Home & Kitchen,Coffee Maker,6,310.55,1863.3,531.5
+ORD00530,2024-11-03,CUST9489,Isabella Miller,North,Sports,Running Shoes,4,422.33,1689.32,331.67
+ORD00166,2024-11-03,CUST3463,David Williams,South,Home & Kitchen,Toaster,4,387.89,1551.56,449.48
+ORD00377,2024-11-03,CUST4951,Robert Moore,North,Clothing,Dress,4,129.28,517.12,160.04
+ORD00143,2024-11-03,CUST8900,Ava Brown,East,Sports,Tennis Racket,2,109.61,219.22,45.1
+ORD00460,2024-11-05,CUST4633,John Hernandez,East,Home & Kitchen,Air Fryer,1,220.74,220.74,64.11
+ORD00118,2024-11-06,CUST3240,Sophia Johnson,East,Books,Fiction Novel,1,33.18,33.18,9.84
+ORD00497,2024-11-06,CUST6008,Daniel Jones,East,Home & Kitchen,Vacuum Cleaner,2,88.24,176.48,37.53
+ORD00641,2024-11-06,CUST3459,Olivia Jones,South,Electronics,Headphones,1,496.69,496.69,147.04
+ORD00617,2024-11-06,CUST6901,Sophia Smith,East,Books,Business Book,1,49.19,49.19,12.38
+ORD00994,2024-11-06,CUST9591,Michael Anderson,North,Home & Kitchen,Air Fryer,2,29.14,58.28,12.55
+ORD00192,2024-11-07,CUST5843,Isabella Anderson,West,Clothing,Hoodie,4,74.93,299.72,71.76
+ORD00257,2024-11-07,CUST7868,Evelyn Smith,South,Clothing,T-Shirt,5,28.62,143.1,22.43
+ORD00090,2024-11-08,CUST4241,Charlotte Brown,South,Clothing,Jacket,2,126.6,253.2,41.6
+ORD00228,2024-11-09,CUST8837,Thomas Gonzalez,East,Clothing,Sneakers,1,138.14,138.14,30.18
+ORD00183,2024-11-11,CUST2402,Thomas Lopez,North,Sports,Running Shoes,5,415.72,2078.6,722.66
+ORD00576,2024-11-12,CUST4415,Amelia Gonzalez,East,Home & Kitchen,Coffee Maker,5,260.94,1304.7,206.71
+ORD00347,2024-11-13,CUST3877,Sophia Smith,South,Electronics,Smartphone,2,769.8,1539.6,337.7
+ORD00578,2024-11-13,CUST4568,Sophia Davis,West,Home & Kitchen,Blender,5,87.76,438.8,90.05
+ORD00772,2024-11-13,CUST6915,Richard Jones,West,Home & Kitchen,Vacuum Cleaner,4,164.81,659.24,136.42
+ORD00921,2024-11-14,CUST8357,William Hernandez,North,Sports,Bicycle,4,506.4,2025.6,460.72
+ORD00469,2024-11-14,CUST7839,Harper Martinez,West,Electronics,Smart Watch,1,204.38,204.38,46.23
+ORD00244,2024-11-14,CUST2936,Joseph Martinez,South,Books,Technical Manual,1,30.1,30.1,9.9
+ORD00150,2024-11-14,CUST6053,Emma Davis,West,Sports,Yoga Mat,1,26.0,26.0,5.47
+ORD00274,2024-11-15,CUST1794,John Wilson,South,Clothing,T-Shirt,5,110.47,552.35,83.86
+ORD00312,2024-11-17,CUST9019,Thomas Hernandez,West,Sports,Football,1,477.86,477.86,104.93
+ORD00942,2024-11-18,CUST8293,Sophia Lopez,West,Sports,Tennis Racket,2,321.67,643.34,204.47
+ORD00495,2024-11-18,CUST2103,Robert Brown,South,Sports,Football,2,762.2,1524.4,337.54
+ORD00496,2024-11-18,CUST4842,Sophia Martinez,North,Clothing,Jacket,1,80.59,80.59,17.38
+ORD00824,2024-11-18,CUST9971,Olivia Smith,South,Sports,Football,1,186.1,186.1,63.72
+ORD00947,2024-11-19,CUST3875,Michael Jackson,South,Electronics,Smartphone,1,426.46,426.46,112.58
+ORD00123,2024-11-19,CUST5295,Daniel Gonzalez,East,Electronics,Camera,1,389.04,389.04,60.3
+ORD00463,2024-11-19,CUST3018,Joseph Anderson,South,Books,Fiction Novel,3,31.21,93.63,14.95
+ORD00094,2024-11-19,CUST5415,Daniel Johnson,South,Books,Self-Help Book,2,36.06,72.12,24.03
+ORD00889,2024-11-20,CUST6902,Amelia Garcia,South,Home & Kitchen,Mixer,1,305.97,305.97,86.72
+ORD00752,2024-11-21,CUST6963,Emma Brown,West,Home & Kitchen,Vacuum Cleaner,5,257.18,1285.9,286.9
+ORD00148,2024-11-21,CUST2336,Robert Anderson,West,Books,Self-Help Book,2,27.68,55.36,11.33
+ORD00959,2024-11-22,CUST1425,Joseph Taylor,East,Sports,Dumbbells,1,104.25,104.25,15.89
+ORD00705,2024-11-22,CUST4961,Daniel Miller,East,Clothing,Jacket,1,88.93,88.93,25.31
+ORD00446,2024-11-24,CUST6123,Charlotte Brown,North,Electronics,Laptop,5,1285.4,6427.0,1816.73
+ORD00284,2024-11-24,CUST9856,David Gonzalez,South,Electronics,Smart Watch,1,1130.91,1130.91,247.86
+ORD00173,2024-11-25,CUST8218,Joseph Martinez,West,Sports,Running Shoes,2,346.56,693.12,126.43
+ORD00726,2024-11-25,CUST7586,David Brown,South,Home & Kitchen,Coffee Maker,4,311.59,1246.36,334.79
+ORD00554,2024-11-26,CUST4259,Daniel Jackson,South,Home & Kitchen,Toaster,2,146.91,293.82,74.07
+ORD00165,2024-11-26,CUST1857,David Williams,East,Electronics,Smart Watch,1,1033.65,1033.65,213.79
+ORD00418,2024-11-29,CUST1145,Amelia Jones,South,Sports,Yoga Mat,1,194.54,194.54,52.85
+ORD00984,2024-11-30,CUST5496,James Martin,South,Sports,Tennis Racket,1,26.66,26.66,5.6
+ORD00540,2024-11-30,CUST4115,Amelia Miller,South,Clothing,Jacket,1,42.92,42.92,8.18
+ORD00673,2024-12-01,CUST8625,Amelia Davis,South,Clothing,Dress,1,49.84,49.84,11.1
+ORD00282,2024-12-01,CUST5593,Harper Jackson,North,Clothing,Jacket,1,17.11,17.11,3.28
+ORD00888,2024-12-02,CUST6556,Evelyn Anderson,South,Home & Kitchen,Mixer,1,291.77,291.77,99.77
+ORD00272,2024-12-02,CUST6530,Robert Thomas,West,Books,Business Book,4,39.31,157.24,34.66
+ORD00485,2024-12-02,CUST7950,Sophia Miller,West,Electronics,Camera,2,1044.76,2089.52,323.35
+ORD00140,2024-12-04,CUST8770,Michael Williams,North,Electronics,Headphones,6,190.02,1140.12,339.48
+ORD00055,2024-12-05,CUST1090,Sophia Wilson,South,Clothing,Hoodie,2,84.92,169.84,27.18
+ORD00993,2024-12-06,CUST9005,John Garcia,South,Electronics,Headphones,1,461.54,461.54,90.74
+ORD00115,2024-12-07,CUST5097,Joseph Martinez,South,Books,Biography,2,14.27,28.54,6.46
+ORD00471,2024-12-08,CUST5835,James Moore,North,Home & Kitchen,Vacuum Cleaner,1,63.43,63.43,20.53
+ORD00040,2024-12-08,CUST3442,Harper Johnson,East,Sports,Running Shoes,2,135.51,271.02,47.56
+ORD00990,2024-12-08,CUST9808,Isabella Hernandez,North,Sports,Yoga Mat,4,739.27,2957.08,534.46
+ORD00940,2024-12-09,CUST3190,John Martin,West,Electronics,Laptop,2,1025.42,2050.84,477.09
+ORD00851,2024-12-10,CUST7513,James Gonzalez,West,Sports,Tennis Racket,1,76.98,76.98,20.12
+ORD00956,2024-12-11,CUST2065,William Johnson,West,Electronics,Tablet,1,935.57,935.57,221.14
+ORD00965,2024-12-12,CUST8657,Evelyn Hernandez,East,Sports,Tennis Racket,1,346.58,346.58,63.24
+ORD00615,2024-12-12,CUST1301,Richard Jackson,North,Home & Kitchen,Coffee Maker,4,47.54,190.16,36.16
+ORD00818,2024-12-13,CUST8695,Daniel Smith,East,Books,Self-Help Book,1,25.61,25.61,6.77
+ORD00616,2024-12-14,CUST5444,Emma Anderson,North,Electronics,Headphones,5,1007.54,5037.7,1423.64
+ORD00943,2024-12-14,CUST1138,Sophia Anderson,East,Clothing,Sneakers,3,16.26,48.78,14.57
+ORD00941,2024-12-14,CUST9011,Richard Moore,North,Electronics,Smart Watch,1,94.87,94.87,30.02
+ORD00099,2024-12-16,CUST8941,Sophia Smith,South,Clothing,Jacket,1,89.36,89.36,23.27
+ORD00441,2024-12-18,CUST3247,Charlotte Brown,North,Home & Kitchen,Blender,1,319.29,319.29,79.68
+ORD00226,2024-12-18,CUST2800,James Smith,West,Home & Kitchen,Vacuum Cleaner,1,81.79,81.79,23.56
+ORD00837,2024-12-18,CUST6945,Sophia Moore,South,Books,Biography,5,10.31,51.55,17.64
+ORD00360,2024-12-18,CUST7102,Joseph Williams,North,Sports,Dumbbells,2,517.03,1034.06,236.67
+ORD00138,2024-12-19,CUST2874,Harper Miller,West,Books,Business Book,3,26.55,79.65,25.13
+ORD00311,2024-12-21,CUST2025,Daniel Brown,South,Home & Kitchen,Toaster,2,98.9,197.8,34.18
+ORD00245,2024-12-21,CUST6095,Sophia Martinez,East,Sports,Dumbbells,1,190.92,190.92,33.74
+ORD00876,2024-12-22,CUST5876,David Jackson,West,Books,Self-Help Book,1,42.31,42.31,9.23
+ORD00101,2024-12-23,CUST5479,Charlotte Thomas,West,Clothing,Sneakers,1,89.42,89.42,20.27
+ORD00179,2024-12-23,CUST8685,Joseph Martin,North,Electronics,Laptop,5,421.09,2105.45,667.41
+ORD00060,2024-12-24,CUST4505,Michael Wilson,West,Home & Kitchen,Air Fryer,1,199.72,199.72,32.45
+ORD00811,2024-12-24,CUST3689,Amelia Wilson,South,Home & Kitchen,Mixer,7,170.91,1196.37,362.26
+ORD00864,2024-12-25,CUST8861,Joseph Rodriguez,North,Home & Kitchen,Blender,2,271.06,542.12,184.42
+ORD00478,2024-12-25,CUST6207,Thomas Davis,South,Sports,Yoga Mat,2,633.28,1266.56,230.35
+ORD00299,2024-12-26,CUST4434,Joseph Martinez,North,Books,Technical Manual,2,29.97,59.94,16.58
+ORD00618,2024-12-27,CUST2631,David Thomas,North,Clothing,Jeans,1,82.59,82.59,19.95
+ORD00205,2024-12-27,CUST4694,Mia Taylor,East,Electronics,Tablet,2,334.64,669.28,228.41
+ORD00619,2024-12-30,CUST1352,Emma Davis,East,Home & Kitchen,Vacuum Cleaner,4,172.52,690.08,125.18
+ORD00137,2024-12-30,CUST6327,Richard Martin,East,Books,Self-Help Book,2,34.22,68.44,11.62
+ORD00638,2024-12-30,CUST4308,Joseph Williams,East,Home & Kitchen,Mixer,1,268.22,268.22,78.4
+ORD00843,2024-12-31,CUST3131,Evelyn Wilson,East,Books,Biography,1,44.94,44.94,7.94
+ORD00960,2024-12-31,CUST2106,Daniel Miller,South,Sports,Tennis Racket,3,297.21,891.63,219.59
+ORD00902,2024-12-31,CUST9516,Isabella Wilson,West,Sports,Tennis Racket,1,582.81,582.81,123.99
+ORD00929,2024-12-31,CUST1958,Isabella Gonzalez,North,Home & Kitchen,Coffee Maker,2,179.81,359.62,77.26
